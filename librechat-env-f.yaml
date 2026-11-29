@@ -1852,7 +1852,6 @@ endpoints:
           - Gryphe/MythoMax-L2-13b
           - LatitudeGames/Wayfarer-Large-70B-Llama-3.3
           - Meta-Llama-3-1-8B-Instruct-FP8
-          - Qwen3.5-27B-Blossom-V6.4-Derestricted
           - Qwen3.5-27B-BlueStar-v3-Derestricted
           - Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted
           - Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite
@@ -1936,7 +1935,6 @@ endpoints:
           - bytedance-seed/seed-2.0-code
           - bytedance-seed/seed-2.0-lite
           - bytedance/doubao-seed-character
-          - celeris-1
           - claw-high
           - claw-low
           - claw-medium
