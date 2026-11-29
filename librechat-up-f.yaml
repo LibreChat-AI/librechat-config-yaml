@@ -1523,7 +1523,6 @@ endpoints:
           - LatitudeGames/Wayfarer-Large-70B-Llama-3.3
           - Meta-Llama-3-1-8B-Instruct-FP8
           - Qwen/QwQ-32B-Preview
-          - Qwen3.5-27B-Blossom-V6.4-Derestricted
           - Qwen3.5-27B-BlueStar-v3-Derestricted
           - Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted
           - Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite
@@ -2381,7 +2380,6 @@ endpoints:
           - mistralai/pixtral-large-2502
           - mistralai/voxtral-small-24b-2507
           - '---MOONSHOTAI---'
-          - moonshotai/kimi-k2
           - moonshotai/kimi-k2-0905
           - moonshotai/kimi-k2.5
           - moonshotai/kimi-k2.6
