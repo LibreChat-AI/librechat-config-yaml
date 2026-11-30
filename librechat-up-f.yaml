@@ -1984,7 +1984,6 @@ endpoints:
           - fireworks/ember-1
           - gemini-2.5-flash
           - gemini-2.5-flash-lite
-          - gemini-2.5-flash-nothinking
           - gemini-2.5-pro
           - gemini-2.5-pro-preview-06-05
           - gemini-3-pro-image-preview
@@ -2718,7 +2717,6 @@ endpoints:
           - mistralai/pixtral-large-2502
           - mistralai/voxtral-small-24b-2507
           - '---MOONSHOTAI---'
-          - moonshotai/kimi-k2
           - moonshotai/kimi-k2-0905
           - moonshotai/kimi-k2.5
           - moonshotai/kimi-k2.6
