@@ -1205,7 +1205,7 @@ def _reload_all_providers():
         "providers.openrouter", "providers.nanogpt", "providers.apipie",
         "providers.sambanova", "providers.perplexity", "providers.togetherai",
         "providers.cohere", "providers.unify", "providers.huggingface",
-        "providers.ai302", "providers.deepseek", "providers.fireworks",
+        "providers.ai302", "providers.acedata", "providers.deepseek", "providers.fireworks",
         "providers.glhf", "providers.kluster", "providers.mistral",
         "providers.hyperbolic", "providers.xai",
     ]
@@ -1218,8 +1218,8 @@ def _reload_all_providers():
 
 
 class TestRegistration:
-    def test_all_22_providers_registered(self):
-        """All 22 providers must be discoverable."""
+    def test_all_21_providers_registered(self):
+        """All 21 providers must be discoverable."""
         registry = _reload_all_providers()
         expected = {
             "302AI", "APIpie", "Ace Data Cloud", "cohere", "deepseek", "Fireworks",
@@ -1235,7 +1235,7 @@ class TestRegistration:
 
     def test_registry_count(self):
         registry = _reload_all_providers()
-        assert len(registry) == 22
+        assert len(registry) == 21
 
 
 class TestNoDuplicates:
