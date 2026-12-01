@@ -1808,6 +1808,18 @@ endpoints:
         - "frequency_penalty"
         - "presence_penalty"
 
+    - name: "ModelFold"
+      iconURL: "https://raw.githubusercontent.com/LibreChat-AI/librechat-config-yaml/refs/heads/main/icons/modelfold.png"
+      apiKey: "user_provided"
+      baseURL: "https://modelfold.ai/v1"
+      models:
+        default:
+          - "deepseek-v4-flash"
+        fetch: false
+      titleConvo: false
+      summarize: false
+      modelDisplayLabel: "ModelFold"
+
     # NanoGPT
     # https://nano-gpt.com/api
     # Model list: https://nano-gpt.com/api/models
