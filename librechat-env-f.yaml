@@ -1599,6 +1599,7 @@ endpoints:
           - anthropic/claude-haiku-5.5
           - anthropic/claude-haiku-latest
           - anthropic/claude-opus-4
+          - anthropic/claude-opus-4.1
           - anthropic/claude-opus-4.5
           - anthropic/claude-opus-4.5:thinking
           - anthropic/claude-opus-4.6
@@ -1692,10 +1693,7 @@ endpoints:
           - featherless-ai/Qwerky-72B
           - fireworks/ember-1
           - free-model
-          - gemini-2.5-flash
           - gemini-2.5-flash-lite
-          - gemini-2.5-pro
-          - gemini-2.5-pro-preview-06-05
           - gemini-3-pro-image-preview
           - gemma-4-12b-it
           - gemma-4-12b-it-semancer
@@ -1747,6 +1745,8 @@ endpoints:
           - google/gemma4-31b-splituntied
           - heabsy/cyberheabsy
           - heabsy/qwen3.8-27b-uncensored-fast
+          - hemmingway/hemmingway-1
+          - hemmingway/hemmingway-1.5
           - hermes-high
           - hermes-low
           - hermes-medium
@@ -1776,7 +1776,6 @@ endpoints:
           - jaredpalmer/kev-4b
           - jaredpalmer/kev-9b
           - jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf
-          - jiunsong/supergemma4-26b-uncensored
           - kitani/clover-2
           - kitani/clover-2:thinking
           - kitani/evolve-beta
@@ -2214,6 +2213,7 @@ endpoints:
           - nvidia/nemotron-3.5-super-vl:free
           - particle-ai/particle-1:free
           - recursive/flint-v1.0:free
+          - scaledown/toolcall:free
           - '---AION-LABS---'
           - aion-labs/aion-2.0
           - aion-labs/aion-3.0
@@ -2253,7 +2253,6 @@ endpoints:
           - anthropic/claude-opus-5.5:batch
           - anthropic/claude-opus-5:batch
           - anthropic/claude-sonnet-4.5
-          - anthropic/claude-sonnet-4.5:batch
           - anthropic/claude-sonnet-4.6
           - anthropic/claude-sonnet-4.6:batch
           - anthropic/claude-sonnet-5
@@ -2289,10 +2288,8 @@ endpoints:
           - deepseek/deepseek-v4.1-flash-1017:batch
           - deepseek/deepseek-v4.1-flash:batch
           - '---GOOGLE---'
-          - google/gemini-2.5-flash
           - google/gemini-2.5-flash-image
           - google/gemini-2.5-flash-lite
-          - google/gemini-2.5-pro
           - google/gemini-2.5-pro-preview
           - google/gemini-3-flash-preview
           - google/gemini-3-flash-preview:batch
@@ -2339,8 +2336,8 @@ endpoints:
           - '---INCLUSIONAI---'
           - inclusionai/ling-3.0-flash
           - inclusionai/ling-3.0-flash-vl
-          - inclusionai/ling-3.0-tiny
           - inclusionai/ling-3.1-flash
+          - inclusionai/ling-3.2-air
           - inclusionai/ling-3.2-flash
           - inclusionai/lingsante-3.1-air-vl
           - '---META---'
@@ -2407,10 +2404,6 @@ endpoints:
           - morph/morph-v3-fast:batch
           - morph/morph-v3-large
           - morph/morph-v3-large:batch
-          - '---NEX-AGI---'
-          - nex-agi/nex-n2.5-mini
-          - nex-agi/nex-n2.5-pro
-          - nex-agi/nex-n2.6
           - '---NVIDIA---'
           - nvidia/nemotron-3-nano-30b-a3b
           - nvidia/nemotron-3-super-120b-a12b
@@ -2439,7 +2432,6 @@ endpoints:
           - openai/gpt-4o:batch
           - openai/gpt-5
           - openai/gpt-5-image
-          - openai/gpt-5-image-mini
           - openai/gpt-5-mini
           - openai/gpt-5-mini:batch
           - openai/gpt-5-nano
@@ -2586,6 +2578,10 @@ endpoints:
           - sakana/fugu-ultra
           - sakana/fugu-ultra-v2
           - sakana/sakana-namazu
+          - '---STEPFUN---'
+          - stepfun/step-3.7-flash
+          - stepfun/step-5
+          - stepfun/step-5-preview
           - '---TENCENT---'
           - tencent/hy-mt2-1.8b
           - tencent/hy-mt2-30b-a3b
@@ -2636,7 +2632,6 @@ endpoints:
           - z-ai/glm-5-turbo
           - z-ai/glm-5.1
           - z-ai/glm-5.2
-          - z-ai/glm-5.2:batch
           - z-ai/glm-5.3
           - z-ai/glm-5.3-flash
           - z-ai/glm-5.3-flash:batch
@@ -2654,6 +2649,12 @@ endpoints:
           - ~deepseek/deepseek-flash-latest
           - ~deepseek/deepseek-pro-latest
           - ~deepseek/deepseek-v4-flash-latest
+          - '---~GOOGLE---'
+          - ~google/gemini-carbon-latest
+          - ~google/gemini-flash-latest
+          - ~google/gemini-hydrogen-latest
+          - ~google/gemini-neon-latest
+          - ~google/gemini-pro-latest
           - '---~OPENAI---'
           - ~openai/gpt-astra-latest
           - ~openai/gpt-luna-latest
@@ -2676,8 +2677,6 @@ endpoints:
           - liquid/lfm-3-1.7b
           - mancer/weaver
           - microsoft/phi-4
-          - moondream/moondream3-preview
-          - moondream/moondream3.1-9b-a2b
           - motif-technologies/motif-3
           - nousresearch/hermes-4-405b
           - particle-ai/particle-1
@@ -2693,18 +2692,14 @@ endpoints:
           - relace/relace-search
           - ricursiveai/ripple-65b-preview
           - sao10k/l3-lunaris-8b
-          - sao10k/l3.1-euryale-70b
           - scaledown/extract
           - scaledown/summarize
-          - stepfun/step-3.7-flash
-          - stepfun/step-5-preview
           - tngtech/deepseek-r1t2-chimera
           - typesafe/jev-router
           - undi95/remm-slerp-l2-13b
           - writer/palmyra-x5
-          - ~google/gemini-flash-latest
-          - ~google/gemini-pro-latest
           - ~moonshotai/kimi-latest
+          - ~moonshotai/kimi-pro-latest
           - ~unbiased/pareto-latest
           - ~x-ai/grok-latest
           - ~z-ai/glm-flash-latest
