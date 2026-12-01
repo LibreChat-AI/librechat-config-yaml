@@ -54,6 +54,7 @@ Contributions are welcome!
 | Hyperbolic | https://app.hyperbolic.xyz/ |
 | Kluster | https://platform.kluster.ai/apikeys |
 | Mistral | https://mistral.ai/ |
+| Morse | https://console.trymorse.ai |
 | NanoGPT | https://nano-gpt.com/api |
 | NVIDIA | https://build.nvidia.com/explore/discover |
 | OpenRouter | https://openrouter.ai/ |
