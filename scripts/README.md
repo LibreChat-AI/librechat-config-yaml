@@ -100,6 +100,7 @@ This repository includes automated daily model updates via GitHub Actions.
    HYPERBOLIC_API_KEY
    KLUSTER_API_KEY
    MISTRAL_API_KEY
+   MORSE_API_KEY
    NANOGPT_API_KEY
    NVIDIA_API_KEY
    OPENROUTER_KEY
@@ -198,6 +199,7 @@ librechat-config-yaml/
 │   ├── hyperbolic.py          # Fetch models from Hyperbolic
 │   ├── kluster.py             # Fetch models from Kluster
 │   ├── mistral.py             # Fetch models from Mistral
+│   ├── morse.py               # Fetch models from Morse
 │   ├── nanogpt.py             # Fetch models from NanoGPT
 │   ├── nvidia.py              # Fetch models from Nvidia
 │   ├── openrouter.py          # Fetch models from OpenRouter
@@ -240,6 +242,7 @@ The tool can update model lists from:
 - Hyperbolic
 - Kluster
 - Mistral
+- Morse
 - NanoGPT
 - Nvidia
 - OpenRouter
@@ -311,6 +314,7 @@ Most provider scripts require valid API keys for testing:
 
 | Provider | Key Required | Notes |
 |----------|--------------|-------|
+| Morse | ❌ No | Public API |
 | NVIDIA | ❌ No | Public API |
 | OpenRouter | ❌ No | Public API |
 | Cohere | ✅ Yes | Free tier available |
