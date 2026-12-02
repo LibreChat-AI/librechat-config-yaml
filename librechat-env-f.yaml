@@ -1868,11 +1868,14 @@ endpoints:
           - TEE/gemma4-31b:thinking
           - TEE/glm-5.1
           - TEE/glm-5.1-thinking
+          - TEE/glm-5.2
+          - TEE/glm-5.2:thinking
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
           - TEE/inkling-2-small
+          - TEE/kimi-k2.6
           - TEE/kimi-k3
           - TEE/kimi-k3.1-pro
           - TEE/llama3-3-70b
@@ -1906,6 +1909,7 @@ endpoints:
           - anthropic/claude-haiku-4.5:thinking
           - anthropic/claude-haiku-5.5
           - anthropic/claude-haiku-latest
+          - anthropic/claude-opus-4.1
           - anthropic/claude-opus-4.5
           - anthropic/claude-opus-4.5:thinking
           - anthropic/claude-opus-4.6
@@ -1990,8 +1994,6 @@ endpoints:
           - featherless-ai/Qwerky-72B
           - fireworks/ember-1
           - gemini-2.5-flash-lite
-          - gemini-2.5-pro
-          - gemini-2.5-pro-preview-06-05
           - gemini-3-pro-image-preview
           - gemma-4-12b-it
           - gemma-4-12b-it-semancer
@@ -2542,8 +2544,8 @@ endpoints:
           - nvidia/nemotron-3-ultra-550b-a55b:free
           - nvidia/nemotron-3.5-lightning:free
           - nvidia/nemotron-3.5-super-vl:free
-          - particle-ai/particle-1:free
           - recursive/flint-v1.0:free
+          - scaledown/toolcall:free
           - '---AION-LABS---'
           - aion-labs/aion-2.0
           - aion-labs/aion-3.0
@@ -2552,6 +2554,7 @@ endpoints:
           - aion-labs/aion-3.5-mini
           - aion-labs/aion-rp-llama-3.1-8b
           - '---AMAZON---'
+          - amazon/ergo-1.0
           - amazon/nova-2-lite-v1
           - amazon/nova-lite-v1
           - amazon/nova-micro-v1
@@ -2618,10 +2621,8 @@ endpoints:
           - deepseek/deepseek-v4.1-flash-1017:batch
           - deepseek/deepseek-v4.1-flash:batch
           - '---GOOGLE---'
-          - google/gemini-2.5-flash
           - google/gemini-2.5-flash-image
           - google/gemini-2.5-flash-lite
-          - google/gemini-2.5-pro
           - google/gemini-2.5-pro-preview
           - google/gemini-3-flash-preview
           - google/gemini-3-flash-preview:batch
@@ -2764,7 +2765,6 @@ endpoints:
           - openai/gpt-4o:batch
           - openai/gpt-5
           - openai/gpt-5-image
-          - openai/gpt-5-image-mini
           - openai/gpt-5-mini
           - openai/gpt-5-mini:batch
           - openai/gpt-5-nano
@@ -3025,7 +3025,6 @@ endpoints:
           - relace/relace-search
           - ricursiveai/ripple-65b-preview
           - sao10k/l3-lunaris-8b
-          - sao10k/l3.1-euryale-70b
           - scaledown/extract
           - scaledown/summarize
           - tngtech/deepseek-r1t2-chimera
