@@ -1861,6 +1861,7 @@ endpoints:
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
+          - TEE/gemma4-31b-heretic
           - TEE/gemma4-31b:thinking
           - TEE/glm-5.1
           - TEE/glm-5.1-thinking
@@ -1870,6 +1871,7 @@ endpoints:
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
+          - TEE/inkling-2-mini-uncensored
           - TEE/inkling-2-small
           - TEE/kimi-k2.6
           - TEE/kimi-k3
@@ -2062,7 +2064,6 @@ endpoints:
           - inclusionai/ling-3.0-tiny
           - inclusionai/ling-3.0-tiny:thinking
           - inclusionai/ling-3.1-flash
-          - inclusionai/ling-3.2-flash
           - inclusionai/lingsante-3.1-air-vl
           - inference-net/schematron-v2-small
           - inference-net/schematron-v2-turbo
@@ -2070,7 +2071,6 @@ endpoints:
           - jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf
           - kitani/clover-2
           - kitani/clover-2:thinking
-          - kitani/evolve-beta
           - lightonai/LightOnOCR-2-1B
           - liquid/lfm-2.5-2.6b
           - liquid/lfm-2.5-24b-a2b
@@ -2540,7 +2540,7 @@ endpoints:
           - nvidia/nemotron-3-ultra-550b-a55b:free
           - nvidia/nemotron-3.5-lightning:free
           - nvidia/nemotron-3.5-super-vl:free
-          - recursive/flint-v1.0:free
+          - recursive/flint-v1.1:free
           - scaledown/toolcall:free
           - '---AION-LABS---'
           - aion-labs/aion-2.0
@@ -2615,6 +2615,7 @@ endpoints:
           - deepseek/deepseek-v4.1-flash
           - deepseek/deepseek-v4.1-flash-1017
           - deepseek/deepseek-v4.1-flash-1017:batch
+          - deepseek/deepseek-v4.1-flash-1017:tee
           - deepseek/deepseek-v4.1-flash:batch
           - '---GOOGLE---'
           - google/gemini-2.5-flash-image
@@ -2667,7 +2668,6 @@ endpoints:
           - inclusionai/ling-3.0-flash-vl
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
-          - inclusionai/ling-3.2-flash
           - inclusionai/lingsante-3.1-air-vl
           - '---META---'
           - meta/muse-ember
@@ -2720,7 +2720,6 @@ endpoints:
           - mistralai/pixtral-large-2502
           - mistralai/voxtral-small-24b-2507
           - '---MOONSHOTAI---'
-          - moonshotai/kimi-k2-0905
           - moonshotai/kimi-k2.5
           - moonshotai/kimi-k2.6
           - moonshotai/kimi-k2.7-code
@@ -2744,12 +2743,10 @@ endpoints:
           - openai/gpt-3.5-turbo-0613
           - openai/gpt-3.5-turbo-16k
           - openai/gpt-4
-          - openai/gpt-4-turbo:batch
           - openai/gpt-4.1
           - openai/gpt-4.1-mini
           - openai/gpt-4.1-mini:batch
           - openai/gpt-4.1-nano
-          - openai/gpt-4.1-nano:batch
           - openai/gpt-4.1:batch
           - openai/gpt-4o
           - openai/gpt-4o-2024-05-13
@@ -2842,10 +2839,8 @@ endpoints:
           - openai/gpt-oss-20b:batch
           - openai/gpt-oss-safeguard-20b
           - openai/o3
-          - openai/o3-mini:batch
           - openai/o3-pro
           - openai/o3:batch
-          - openai/o4-mini:batch
           - '---OPENROUTER---'
           - openrouter/auto-beta
           - openrouter/auto-code
@@ -2964,10 +2959,12 @@ endpoints:
           - z-ai/glm-5.3
           - z-ai/glm-5.3-flash
           - z-ai/glm-5.3-flash:batch
+          - z-ai/glm-5.3-flash:tee
           - z-ai/glm-5.3-flashx
           - z-ai/glm-5.3-flashx-legal
           - z-ai/glm-5.3-prime
           - z-ai/glm-5.3:batch
+          - z-ai/glm-5.4
           - z-ai/glm-5v-turbo
           - '---~ANTHROPIC---'
           - ~anthropic/claude-fable-latest
@@ -3029,6 +3026,7 @@ endpoints:
           - writer/palmyra-x5
           - ~moonshotai/kimi-latest
           - ~moonshotai/kimi-pro-latest
+          - ~recursive/flint-latest
           - ~unbiased/pareto-latest
           - ~x-ai/grok-latest
           - ~z-ai/glm-flash-latest
