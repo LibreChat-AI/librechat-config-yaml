@@ -1927,7 +1927,6 @@ endpoints:
           - Gryphe/MythoMax-L2-13b
           - LatitudeGames/Wayfarer-Large-70B-Llama-3.3
           - Meta-Llama-3-1-8B-Instruct-FP8
-          - Qwen3.5-27B-BlueStar-v3-Derestricted
           - Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted
           - Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite
           - ReadyArt/MS3.2-The-Omega-Directive-24B-Unslop-v2.0
@@ -1936,6 +1935,7 @@ endpoints:
           - Steelskull/L3.3-Electra-R1-70b
           - Steelskull/L3.3-MS-Nevoria-70b
           - Steelskull/L3.3-Nevoria-R1-70b
+          - TEE/deepseek-v3.2
           - TEE/deepseek-v4.1-flash
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
@@ -1958,7 +1958,6 @@ endpoints:
           - TEE/llama3-3-70b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
-          - TheDrummer/Artemis-v1.1
           - abacusai/Dracarys-72B-Instruct
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -1973,6 +1972,7 @@ endpoints:
           - aisingapore/gemma-sea-lion-v4-27b-it
           - aisingapore/qwen-sea-lion-v4-32b-it
           - aleph-alpha/kolibri-1
+          - amazon/ergo-1.0
           - amazon/nova-2-lite-v1
           - amazon/nova-lite-v1
           - amazon/nova-pro-v1
@@ -2184,7 +2184,6 @@ endpoints:
           - minimax/minimax-m2.1
           - minimax/minimax-m2.5
           - minimax/minimax-m2.7
-          - minimax/minimax-m2.7-turbo
           - minimax/minimax-m3
           - minimax/minimax-m3.1-flash
           - minimax/minimax-m3:thinking
@@ -2432,8 +2431,6 @@ endpoints:
           - unsloth/gemma-3-4b-it
           - upstage/solar-mini-4-5
           - upstage/solar-mini-4-5:thinking
-          - upstage/solar-mini4
-          - upstage/solar-mini4:thinking
           - upstage/solar-pro-4-contributor
           - upstage/solar-pro-4-contributor:thinking
           - upstage/solar-pro4
@@ -2496,6 +2493,8 @@ endpoints:
           - z-ai/glm-5.3-flashx-legal
           - z-ai/glm-5.3-uncensored
           - z-ai/glm-5.3:thinking
+          - z-ai/glm-5.4
+          - z-ai/glm-5.4:thinking
           - z-ai/glm-5:thinking
           - z-ai/glm-5v-turbo
           - z-ai/glm-5v-turbo:thinking
@@ -2619,8 +2618,10 @@ endpoints:
           - nvidia/nemotron-3-ultra-550b-a55b:free
           - nvidia/nemotron-3.5-lightning:free
           - nvidia/nemotron-3.5-super-vl:free
+          - particle-ai/particle-1:free
           - recursive/flint-v1.1:free
           - scaledown/toolcall:free
+          - ~recursive/flint-latest:free
           - '---AION-LABS---'
           - aion-labs/aion-2.0
           - aion-labs/aion-3.0
@@ -2773,6 +2774,7 @@ endpoints:
           - minimax/minimax-m3
           - minimax/minimax-m3.1-flash
           - minimax/minimax-m3:batch
+          - minimax/minimax-m4
           - '---MISTRALAI---'
           - mistralai/codestral-2508
           - mistralai/codestral-2508:batch
@@ -2981,10 +2983,6 @@ endpoints:
           - sakana/fugu-ultra
           - sakana/fugu-ultra-v2
           - sakana/sakana-namazu
-          - '---STEPFUN---'
-          - stepfun/step-3.7-flash
-          - stepfun/step-5
-          - stepfun/step-5-preview
           - '---TENCENT---'
           - tencent/hy-mt2-1.8b
           - tencent/hy-mt2-30b-a3b
@@ -3005,7 +3003,6 @@ endpoints:
           - thinkingmachines/inkling-small:batch
           - '---UPSTAGE---'
           - upstage/solar-mini-4-5
-          - upstage/solar-mini4
           - upstage/solar-pro-4-contributor
           - upstage/solar-pro4
           - '---X-AI---'
@@ -3052,6 +3049,7 @@ endpoints:
           - ~anthropic/claude-sonnet-latest
           - '---~DEEPSEEK---'
           - ~deepseek/deepseek-flash-latest
+          - ~deepseek/deepseek-flash-latest:tee
           - ~deepseek/deepseek-pro-latest
           - ~deepseek/deepseek-v4-flash-latest
           - '---~GOOGLE---'
@@ -3066,6 +3064,10 @@ endpoints:
           - ~openai/gpt-mini-latest
           - ~openai/gpt-sol-latest
           - ~openai/gpt-terra-latest
+          - '---~Z-AI---'
+          - ~z-ai/glm-flash-latest
+          - ~z-ai/glm-flash-latest:tee
+          - ~z-ai/glm-latest
           - '---OTHERS---'
           - anthracite-org/magnum-v4-72b
           - baidu/ernie-light-dt-1.0-intl
@@ -3099,17 +3101,15 @@ endpoints:
           - sao10k/l3-lunaris-8b
           - scaledown/extract
           - scaledown/summarize
-          - tngtech/deepseek-r1t2-chimera
+          - stepfun/step-3.7-flash
+          - stepfun/step-5
           - typesafe/jev-router
           - undi95/remm-slerp-l2-13b
           - writer/palmyra-x5
           - ~moonshotai/kimi-latest
           - ~moonshotai/kimi-pro-latest
-          - ~recursive/flint-latest
           - ~unbiased/pareto-latest
           - ~x-ai/grok-latest
-          - ~z-ai/glm-flash-latest
-          - ~z-ai/glm-latest
         fetch: false
       dropParams:
         - "stop"
