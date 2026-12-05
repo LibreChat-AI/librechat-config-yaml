@@ -1633,7 +1633,6 @@ endpoints:
           - Qwen/Qwen2.5-7B-Instruct
           - Qwen/Qwen2.5-Coder-32B-Instruct
           - Qwen/Qwen3-0.6B
-          - Qwen/Qwen3-8B
           - Qwen/Qwen3-Coder-Next
           - TinyLlama/TinyLlama-1.1B-Chat-v1.0
           - deepseek-ai/DeepSeek-R1
@@ -1661,6 +1660,7 @@ endpoints:
           - nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
           - openai/gpt-oss-120b
           - openai/gpt-oss-20b
+          - ornith-ai/Ornith-1.5-9B-GGUF
           - prism-ml/Ternary-Bonsai-2-27B-gguf
           - xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic
           - yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF
@@ -1859,10 +1859,12 @@ endpoints:
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v3.2
           - TEE/deepseek-v4.1-flash
+          - TEE/deepseek-v4.1-flash-1017
+          - TEE/deepseek-v4.1-flash-1017-uncensored
+          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
-          - TEE/gemma4-31b-heretic
           - TEE/gemma4-31b:thinking
           - TEE/glm-5.1
           - TEE/glm-5.1-thinking
@@ -1932,6 +1934,8 @@ endpoints:
           - anthropic/claude-sonnet-5.5:thinking
           - anthropic/claude-sonnet-5:thinking
           - anthropic/claude-sonnet-latest
+          - arnict/sillying-beta
+          - arnict/sillying-beta:thinking
           - auto-model
           - auto-model-basic
           - auto-model-premium
@@ -2065,6 +2069,7 @@ endpoints:
           - inclusionai/ling-3.0-tiny
           - inclusionai/ling-3.0-tiny:thinking
           - inclusionai/ling-3.1-flash
+          - inclusionai/ling-3.2-air
           - inclusionai/lingsante-3.1-air-vl
           - inference-net/schematron-v2-small
           - inference-net/schematron-v2-turbo
@@ -2079,6 +2084,7 @@ endpoints:
           - longcat-2.0:thinking
           - lyber/deepseek-v4.1-flash-1017-abliterated
           - lyber/kimi-k3.1-pro-abliterated
+          - lyber/ling-3.1-flash-abliterated
           - meganova-ai/manta-flash-1.0
           - meganova-ai/manta-mini-1.0
           - meganova-ai/manta-pro-1.0
@@ -2109,6 +2115,7 @@ endpoints:
           - minimax/minimax-m3
           - minimax/minimax-m3.1-flash
           - minimax/minimax-m3:thinking
+          - minimax/minimax-m4
           - mistral-code-agent-latest
           - mistral-code-latest
           - mistralai/codestral-2508
@@ -2134,6 +2141,7 @@ endpoints:
           - mlabonne/NeuralDaredevil-8B-abliterated
           - moondream/moondream3-preview
           - moondream/moondream3.1-9b-a2b
+          - moonshotai/Kimi-K2-Instruct-0905
           - moonshotai/kimi-k2.5
           - moonshotai/kimi-k2.5:thinking
           - moonshotai/kimi-k2.6
@@ -2315,6 +2323,8 @@ endpoints:
           - qwen/qwen3.8-max-prime
           - qwen/qwen3.8-max:thinking
           - qwen/qwen3.8-omni-flash
+          - qwen/qwen4-35b-a3b
+          - qwen/qwen4-35b-a3b-uncensored
           - qwen/qwen4-max
           - qwen/qwen4-max:thinking
           - qwen3-vl-235b-a22b-instruct-original
@@ -2334,6 +2344,7 @@ endpoints:
           - soob3123/Veiled-Calla-12B
           - speakleash/bielik-11b-v3.0-instruct
           - stepfun/step-3.7-flash:thinking
+          - stepfun/step-5
           - stepfun/step-5-preview
           - synth-2.5-flash
           - synth-2.5-pro
@@ -2569,6 +2580,9 @@ endpoints:
           - anthropic/claude-haiku-4.5:batch
           - anthropic/claude-haiku-5.5
           - anthropic/claude-haiku-5.5:batch
+          - anthropic/claude-mythos-5
+          - anthropic/claude-mythos-5.1
+          - anthropic/claude-mythos-5.2
           - anthropic/claude-opus-4.1
           - anthropic/claude-opus-4.1:batch
           - anthropic/claude-opus-4.5
@@ -2792,6 +2806,7 @@ endpoints:
           - openai/gpt-5.5-pro
           - openai/gpt-5.5-pro:batch
           - openai/gpt-5.5:batch
+          - openai/gpt-5.6-cyber
           - openai/gpt-5.6-luna
           - openai/gpt-5.6-luna-pro
           - openai/gpt-5.6-luna-pro:batch
@@ -2899,6 +2914,7 @@ endpoints:
           - qwen/qwen3.8-max-0902:batch
           - qwen/qwen3.8-max-prime
           - qwen/qwen3.8-omni-flash
+          - qwen/qwen4-35b-a3b
           - qwen/qwen4-max
           - '---SAKANA---'
           - sakana/fugu-max
@@ -3025,6 +3041,7 @@ endpoints:
           - scaledown/summarize
           - stepfun/step-3.7-flash
           - stepfun/step-5
+          - tngtech/deepseek-r1t2-chimera
           - typesafe/jev-router
           - undi95/remm-slerp-l2-13b
           - writer/palmyra-x5
