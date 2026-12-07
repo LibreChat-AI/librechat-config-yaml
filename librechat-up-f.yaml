@@ -2037,6 +2037,7 @@ endpoints:
           - sakana/fugu-ultra
           - sakana/fugu-ultra-v1.1
           - sarvam-105b
+          - scaledown/toolcall
           - shisa-ai/shisa-v2-llama3.3-70b
           - shisa-ai/shisa-v2.1-llama3.3-70b
           - sicariussicariistuff/assistant-pepe-32b
@@ -2053,7 +2054,6 @@ endpoints:
           - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
-          - tencent/hy4-preview
           - thedrummer/artemis-31b-v1.2
           - thinkingmachines/Inkling-Small
           - thinkingmachines/Inkling-Small:thinking
@@ -2201,7 +2201,6 @@ endpoints:
         default:
           - openrouter/auto
           - '---FREE---'
-          - baidu/ernie-5.5-flash-preview:free
           - google/gemma-4-26b-a4b-it:free
           - google/gemma-4-31b-it:free
           - liquid/lfm-3-1.7b:free
@@ -2657,6 +2656,7 @@ endpoints:
           - ~z-ai/glm-flash-latest:tee
           - ~z-ai/glm-latest
           - '---OTHERS---'
+          - baidu/ernie-5.5-flash-preview
           - baidu/ernie-light-dt-1.0-intl
           - bytedance/ui-tars-1.5-7b
           - cognitivecomputations/dolphin-mistral-24b-venice-edition
