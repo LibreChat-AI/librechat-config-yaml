@@ -1660,6 +1660,7 @@ endpoints:
           - nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
           - openai/gpt-oss-120b
           - openai/gpt-oss-20b
+          - ornith-ai/Ornith-1.5-35B-A3B-GGUF
           - ornith-ai/Ornith-1.5-9B-GGUF
           - prism-ml/Ternary-Bonsai-2-27B-gguf
           - xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic
@@ -1881,7 +1882,6 @@ endpoints:
           - TEE/llama3-3-70b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
-          - TEE/qwen3.8-27b-uncensored-fp8
           - abacusai/Dracarys-72B-Instruct
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -1937,6 +1937,7 @@ endpoints:
           - arnict/sillying-beta
           - arnict/sillying-beta:thinking
           - astorias/kimi-k3.1-pro-uncensored
+          - astorias/kimi-k3.1-pro-uncensored:non-zdr
           - auto-model
           - auto-model-basic
           - auto-model-premium
@@ -2224,6 +2225,7 @@ endpoints:
           - openai/gpt-terra-latest
           - openai/o1
           - openai/o3
+          - orca/orcacyber-ergo-1.0
           - orca/orcacyber-flash-1.0
           - orca/orcacyber-flash-1.0:thinking
           - orca/orcacyber-glm-5.3
@@ -2351,7 +2353,6 @@ endpoints:
           - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
-          - tencent/hy4-preview
           - thedrummer/artemis-31b-v1.2
           - thinkingmachines/Inkling-Small
           - thinkingmachines/Inkling-Small:thinking
