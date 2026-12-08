@@ -1863,7 +1863,6 @@ endpoints:
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
-          - TEE/gemma4-31b-heretic
           - TEE/gemma4-31b:thinking
           - TEE/glm-5.1
           - TEE/glm-5.1-thinking
@@ -1880,6 +1879,7 @@ endpoints:
           - TEE/llama3-3-70b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
+          - TEE/qwen4-35b-a3b-uncensored
           - abacusai/Dracarys-72B-Instruct
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -1894,6 +1894,7 @@ endpoints:
           - aisingapore/gemma-sea-lion-v4-27b-it
           - aisingapore/qwen-sea-lion-v4-32b-it
           - aleph-alpha/kolibri-1
+          - alibaba/qwen-flash
           - amazon/ergo-1.0
           - amazon/nova-2-lite-v1
           - amazon/nova-lite-v1
@@ -1932,8 +1933,6 @@ endpoints:
           - anthropic/claude-sonnet-5.5:thinking
           - anthropic/claude-sonnet-5:thinking
           - anthropic/claude-sonnet-latest
-          - arnict/sillying-beta
-          - arnict/sillying-beta:thinking
           - astorias/kimi-k3.1-pro-uncensored
           - astorias/kimi-k3.1-pro-uncensored:non-zdr
           - auto-model
@@ -2047,6 +2046,7 @@ endpoints:
           - google/gemma4-31b-splituntied
           - heabsy/cyberheabsy
           - heabsy/qwen3.8-27b-uncensored-fast
+          - heabsy/qwen4-35b-a3b-unc-fast
           - hemmingway/hemmingway-1
           - hemmingway/hemmingway-1.5
           - hermes-high
@@ -2068,6 +2068,7 @@ endpoints:
           - inclusionai/ling-3.0-flash:thinking
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
+          - inclusionai/ling-3.2-flash
           - inclusionai/lingsante-3.1-air-vl
           - inference-net/schematron-v2-small
           - inference-net/schematron-v2-turbo
@@ -2333,10 +2334,15 @@ endpoints:
           - reka/reka-edge-2603
           - reka/reka-flash-3
           - ricursiveai/ripple-65b-preview
+          - routerhub/gemma-4-26b-uncensored
+          - routerhub/glm-5.3-flash-uncensored-roleplay
+          - routerhub/qwen4-abliterated
+          - routerhub/qwen4-uncensored-roleplay
           - sakana/fugu-max
           - sakana/fugu-ultra
           - sakana/fugu-ultra-v1.1
           - sarvam-105b
+          - scaledown/toolcall
           - shisa-ai/shisa-v2-llama3.3-70b
           - shisa-ai/shisa-v2.1-llama3.3-70b
           - sicariussicariistuff/assistant-pepe-32b
@@ -2542,7 +2548,6 @@ endpoints:
         default:
           - openrouter/auto
           - '---FREE---'
-          - baidu/ernie-5.5-flash-preview:free
           - google/gemma-4-26b-a4b-it:free
           - google/gemma-4-31b-it:free
           - liquid/lfm-3-1.7b:free
@@ -2675,6 +2680,7 @@ endpoints:
           - google/gemma-3-27b-it
           - google/gemma-3-4b-it
           - google/gemma-4-26b-a4b-it
+          - google/gemma-4-26b-a4b-it:tee
           - google/gemma-4-31b-it
           - google/lyria-3-clip-preview
           - google/lyria-3-pro-preview
@@ -2683,6 +2689,7 @@ endpoints:
           - inclusionai/ling-3.0-flash-vl
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
+          - inclusionai/ling-3.2-flash
           - inclusionai/lingsante-3.1-air-vl
           - '---META---'
           - meta/muse-ember
@@ -2906,6 +2913,7 @@ endpoints:
           - qwen/qwen3.8-max-prime
           - qwen/qwen3.8-omni-flash
           - qwen/qwen4-35b-a3b
+          - qwen/qwen4-35b-a3b:tee
           - qwen/qwen4-max
           - '---SAKANA---'
           - sakana/fugu-max
@@ -2927,6 +2935,7 @@ endpoints:
           - '---THINKINGMACHINES---'
           - thinkingmachines/inkling
           - thinkingmachines/inkling-2-mini
+          - thinkingmachines/inkling-2-mini:tee
           - thinkingmachines/inkling-2-small
           - thinkingmachines/inkling-small
           - thinkingmachines/inkling-small:batch
@@ -2960,7 +2969,9 @@ endpoints:
           - z-ai/glm-5
           - z-ai/glm-5-turbo
           - z-ai/glm-5.1
+          - z-ai/glm-5.1:tee
           - z-ai/glm-5.2
+          - z-ai/glm-5.2:tee
           - z-ai/glm-5.3
           - z-ai/glm-5.3-flash
           - z-ai/glm-5.3-flash:batch
@@ -2998,6 +3009,7 @@ endpoints:
           - ~z-ai/glm-flash-latest:tee
           - ~z-ai/glm-latest
           - '---OTHERS---'
+          - baidu/ernie-5.5-flash-preview
           - baidu/ernie-light-dt-1.0-intl
           - bytedance/ui-tars-1.5-7b
           - cognitivecomputations/dolphin-mistral-24b-venice-edition
