@@ -1795,6 +1795,7 @@ endpoints:
           - lyber/deepseek-v4.1-flash-1017-abliterated
           - lyber/kimi-k3.1-pro-abliterated
           - lyber/ling-3.1-flash-abliterated
+          - lyber/ling-3.2-flash-abliterated
           - meganova-ai/manta-flash-1.0
           - meganova-ai/manta-mini-1.0
           - meganova-ai/manta-pro-1.0
@@ -1949,6 +1950,7 @@ endpoints:
           - orca/orcacyber-mimo-flash
           - orca/orcacyber-minimax-m3.1-flash
           - orca/orcacyber-qwen3.8-flash-next
+          - orca/orcacyber-qwen4-35b-a3b
           - orca/orcacyber-step-5-preview
           - orca/orcacyber-ultra-1.0
           - orca/orcacyber-zero-1.0
@@ -2203,6 +2205,7 @@ endpoints:
           - poolside/laguna-xs-2.1
           - snowflake/arctic-embed-l
           - stepfun-ai/step-5-preview
+          - thinkingmachines/inkling-2-mini
           - thinkingmachines/inkling-2-small
           - z-ai/glm-5.3-flash
         fetch: false
@@ -2224,6 +2227,7 @@ endpoints:
           - google/gemma-4-26b-a4b-it:free
           - google/gemma-4-31b-it:free
           - liquid/lfm-3-1.7b:free
+          - meta/muse-ember-1.1:free
           - nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
           - nvidia/nemotron-3-ultra-550b-a55b:free
           - nvidia/nemotron-3.5-lightning:free
@@ -2241,6 +2245,7 @@ endpoints:
           - aion-labs/aion-rp-llama-3.1-8b
           - '---AMAZON---'
           - amazon/ergo-1.0
+          - amazon/ergo-1.0:tee
           - amazon/nova-2-lite-v1
           - amazon/nova-lite-v1
           - amazon/nova-micro-v1
@@ -2347,6 +2352,7 @@ endpoints:
           - google/gemini-4-neon:batch
           - google/gemini-nano-banana-2.1
           - google/gemini-nano-banana-2.1:batch
+          - google/gemini-nano-banana-3
           - google/gemini-omni-1.1-flash
           - google/gemini-omni-1.2-flash
           - google/gemma-2-27b-it
@@ -2356,6 +2362,7 @@ endpoints:
           - google/gemma-4-26b-a4b-it
           - google/gemma-4-26b-a4b-it:tee
           - google/gemma-4-31b-it
+          - google/gemma-4-31b-it:tee
           - google/lyria-3-clip-preview
           - google/lyria-3-pro-preview
           - '---INCLUSIONAI---'
@@ -2564,6 +2571,7 @@ endpoints:
           - qwen/qwen3-vl-8b-instruct
           - qwen/qwen3.5-122b-a10b
           - qwen/qwen3.5-27b
+          - qwen/qwen3.5-27b:tee
           - qwen/qwen3.5-35b-a3b
           - qwen/qwen3.5-397b-a17b
           - qwen/qwen3.5-9b
@@ -2571,6 +2579,7 @@ endpoints:
           - qwen/qwen3.5-plus-02-15
           - qwen/qwen3.5-plus-20260420
           - qwen/qwen3.6-27b
+          - qwen/qwen3.6-27b:tee
           - qwen/qwen3.6-35b-a3b
           - qwen/qwen3.6-flash
           - qwen/qwen3.6-plus
@@ -2581,6 +2590,7 @@ endpoints:
           - qwen/qwen3.8-2.4t-a95b
           - qwen/qwen3.8-27b
           - qwen/qwen3.8-27b:batch
+          - qwen/qwen3.8-27b:tee
           - qwen/qwen3.8-flash
           - qwen/qwen3.8-max-0902
           - qwen/qwen3.8-max-0902:batch
@@ -2645,7 +2655,6 @@ endpoints:
           - z-ai/glm-5.1
           - z-ai/glm-5.1:tee
           - z-ai/glm-5.2
-          - z-ai/glm-5.2:tee
           - z-ai/glm-5.3
           - z-ai/glm-5.3-flash
           - z-ai/glm-5.3-flash:batch
@@ -2714,7 +2723,6 @@ endpoints:
           - sao10k/l3-lunaris-8b
           - scaledown/extract
           - scaledown/summarize
-          - stealth/tinsel-alpha
           - stepfun/step-3.7-flash
           - stepfun/step-5
           - tngtech/deepseek-r1t2-chimera
