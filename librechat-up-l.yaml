@@ -50,6 +50,9 @@ mcpServers:
     startup: false
 
 endpoints:
+  agents:
+    promptCache:
+      stableContext: true
   custom:
     # 302AI
     # https://302.ai/
