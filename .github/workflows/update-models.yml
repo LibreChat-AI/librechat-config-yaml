@@ -55,6 +55,7 @@ jobs:
           HYPERBOLIC_API_KEY: ${{ secrets.HYPERBOLIC_API_KEY }}
           KLUSTER_API_KEY: ${{ secrets.KLUSTER_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          MORSE_API_KEY: ${{ secrets.MORSE_API_KEY }}
           NANOGPT_API_KEY: ${{ secrets.NANOGPT_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}

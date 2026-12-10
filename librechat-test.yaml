@@ -1888,6 +1888,104 @@ endpoints:
         - "frequency_penalty"
         - "presence_penalty"
 
+    # Morse
+    # https://trymorse.ai/inference
+    # Model list: https://inference.trymorse.ai/v1/models
+    - name: "Morse"
+      iconURL: "https://trymorse.ai/icon-512-v2.png"
+      apiKey: "${MORSE_API_KEY}"
+      baseURL: "https://inference.trymorse.ai/v1"
+      models:
+        default:
+          - deepseek-ai/deepseek-v4.1-flash-uncensored
+          - deepseek/deepseek-r1-0528
+          - deepseek/deepseek-v3
+          - deepseek/deepseek-v3.1
+          - deepseek/deepseek-v3.2
+          - deepseek/deepseek-v4-flash
+          - deepseek/deepseek-v4-flash-0731
+          - deepseek/deepseek-v4-flash-vision-exp
+          - deepseek/deepseek-v4-pro
+          - deepseek/deepseek-v4-pro-0813
+          - deepseek/deepseek-v4.1-flash
+          - deepseek/deepseek-v4.1-flash-1017
+          - deepseek/deepseek-v4.1-flash-1017-abliterated
+          - deepseek/deepseek-v4.1-flash-1017-ultrafast
+          - google/gemma-3-12b-it
+          - google/gemma-3-27b-it
+          - google/gemma-3-4b-it
+          - google/gemma-4-26b-a4b-it
+          - google/gemma-4-26b-a4b-uncensored
+          - google/gemma-4-31b-it
+          - inclusionai/ling-3.0-flash
+          - inclusionai/ling-3.0-flash-fin
+          - inclusionai/ling-3.0-flash-vl
+          - inclusionai/ling-3.1-flash
+          - meta-llama/llama-3.1-8b-instruct
+          - meta-llama/llama-3.3-70b-instruct
+          - meta-llama/llama-4-scout
+          - meta/muse-glimmer-30b
+          - minimax/minimax-m3
+          - minimax/minimax-m3.1-flash
+          - mistralai/mistral-nemo
+          - mistralai/mistral-small-24b-instruct-2501
+          - mistralai/mistral-small-3.2-24b-instruct
+          - moonshotai/kimi-k2
+          - moonshotai/kimi-k2-0905
+          - moonshotai/kimi-k2.5
+          - moonshotai/kimi-k2.6
+          - moonshotai/kimi-k3
+          - moonshotai/kimi-k3.1-pro
+          - moonshotai/kimi-k3.1-pro-uncensored
+          - nvidia/nemotron-3-super-120b-a12b
+          - nvidia/nemotron-3-ultra-550b-a55b
+          - nvidia/nemotron-3.5-lightning
+          - nvidia/nemotron-3.5-super-vl
+          - openai/gpt-oss-120b
+          - openai/gpt-oss-20b
+          - qwen/qwen-2.5-72b-instruct
+          - qwen/qwen-2.5-7b-instruct
+          - qwen/qwen3-14b
+          - qwen/qwen3-235b-a22b-2507
+          - qwen/qwen3-30b-a3b
+          - qwen/qwen3-32b
+          - qwen/qwen3-coder
+          - qwen/qwen3-next-80b-a3b-instruct
+          - qwen/qwen3-vl-235b-a22b-instruct
+          - qwen/qwen3-vl-30b-a3b-instruct
+          - qwen/qwen3.5-27b
+          - qwen/qwen3.5-35b-a3b
+          - qwen/qwen3.5-397b-a17b
+          - qwen/qwen3.5-9b
+          - qwen/qwen3.6-27b
+          - qwen/qwen3.6-35b-a3b
+          - qwen/qwen3.8-2.4t-a95b
+          - qwen/qwen3.8-27b
+          - stepfun/step-3.7-flash
+          - stepfun/step-5-preview
+          - tencent/hy3
+          - tencent/hy4
+          - tencent/hy4-flash
+          - tencent/hy4-uncensored
+          - thinkingmachines/inkling-small
+          - xiaomi/mimo-v2.6-flash
+          - xiaomi/mimo-v2.6-flash-uncensored
+          - xiaomi/mimo-v2.6-pro
+          - z-ai/glm-4.5-air
+          - z-ai/glm-4.6
+          - z-ai/glm-4.7
+          - z-ai/glm-5
+          - z-ai/glm-5.1
+          - z-ai/glm-5.2
+          - z-ai/glm-5.3
+          - z-ai/glm-5.3-flash
+          - z-ai/glm-5.3-flash-uncensored
+          - z-ai/glm-5.3-uncensored
+        fetch: false
+      titleConvo: true
+      titleModel: "current_model"
+      modelDisplayLabel: "Morse"
+
     # NanoGPT
     # https://nano-gpt.com/api
     # Model list: https://nano-gpt.com/api/models
