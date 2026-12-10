@@ -3469,6 +3469,8 @@ endpoints:
     - name: "xai"
       apiKey: "user_provided"
       baseURL: "https://api.x.ai/v1"
+      promptCacheKey: true
+      promptCacheScope: "user"
       models:
         default:
           - grok-4.20-0309-non-reasoning
