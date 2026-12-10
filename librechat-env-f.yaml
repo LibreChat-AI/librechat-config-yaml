@@ -3131,6 +3131,21 @@ endpoints:
       titleModel: "Meta-Llama-3.1-8B-Instruct"
       modelDisplayLabel: "SambaNova"
 
+    # TheRouter
+    # Model list: https://therouter.ai/models/
+    - name: "TheRouter"
+      iconURL: "https://therouter.ai/logo-black.svg"
+      apiKey: "${THEROUTER_API_KEY}"
+      baseURL: "https://api.therouter.ai/v1"
+      models:
+        default:
+          - openai/gpt-4o-mini
+          - anthropic/claude-haiku-4.5
+        fetch: false
+      titleConvo: false
+      summarize: false
+      modelDisplayLabel: "TheRouter"
+
     # together.ai
     # https://api.together.ai/settings/api-keys
     # Model list: https://docs.together.ai/docs/inference-models
