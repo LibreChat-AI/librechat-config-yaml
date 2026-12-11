@@ -1405,6 +1405,7 @@ endpoints:
           - ornith-ai/Ornith-1.5-35B-A3B-GGUF
           - ornith-ai/Ornith-1.5-9B-GGUF
           - prism-ml/Ternary-Bonsai-2-27B-gguf
+          - prism-ml/Ternary-Bonsai-2.5-27B-GGUF
           - xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic
           - yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF
           - yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF
@@ -1602,7 +1603,6 @@ endpoints:
           - Steelskull/L3.3-MS-Evayale-70B
           - Steelskull/L3.3-MS-Nevoria-70b
           - Steelskull/L3.3-Nevoria-R1-70b
-          - TEE/deepseek-v3.2
           - TEE/deepseek-v4.1-flash
           - TEE/deepseek-v4.1-flash-1017
           - TEE/deepseek-v4.1-flash-1017-uncensored
@@ -1611,8 +1611,6 @@ endpoints:
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
           - TEE/gemma4-31b:thinking
-          - TEE/glm-5.1
-          - TEE/glm-5.1-thinking
           - TEE/glm-5.2
           - TEE/glm-5.2:thinking
           - TEE/glm-5.3
@@ -1620,7 +1618,6 @@ endpoints:
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
           - TEE/inkling-2-small
-          - TEE/kimi-k2.6
           - TEE/kimi-k3
           - TEE/kimi-k3.1-pro
           - TEE/llama3-3-70b
@@ -2514,13 +2511,8 @@ endpoints:
           - openai/gpt-4o-mini:batch
           - openai/gpt-4o:batch
           - openai/gpt-5
-          - openai/gpt-5-image
           - openai/gpt-5-mini
-          - openai/gpt-5-mini:batch
           - openai/gpt-5-nano
-          - openai/gpt-5-nano:batch
-          - openai/gpt-5-pro
-          - openai/gpt-5-pro:batch
           - openai/gpt-5.1
           - openai/gpt-5.1-codex
           - openai/gpt-5.1-codex-max
@@ -2559,7 +2551,6 @@ endpoints:
           - openai/gpt-5.6-terra-pro
           - openai/gpt-5.6-terra-pro:batch
           - openai/gpt-5.6-terra:batch
-          - openai/gpt-5:batch
           - openai/gpt-6-astra
           - openai/gpt-6-astra-pro
           - openai/gpt-6-astra-pro:batch
@@ -2596,9 +2587,6 @@ endpoints:
           - openai/gpt-oss-20b
           - openai/gpt-oss-20b:batch
           - openai/gpt-oss-safeguard-20b
-          - openai/o3
-          - openai/o3-pro
-          - openai/o3:batch
           - '---OPENROUTER---'
           - openrouter/auto-beta
           - openrouter/auto-code
@@ -2669,7 +2657,6 @@ endpoints:
           - tencent/hy-mt2-1.8b
           - tencent/hy-mt2-30b-a3b
           - tencent/hy-mt2-7b
-          - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
           - '---THEDRUMMER---'
