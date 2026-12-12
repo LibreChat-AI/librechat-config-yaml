@@ -2797,13 +2797,8 @@ endpoints:
           - openai/gpt-4o-mini:batch
           - openai/gpt-4o:batch
           - openai/gpt-5
-          - openai/gpt-5-image
           - openai/gpt-5-mini
-          - openai/gpt-5-mini:batch
           - openai/gpt-5-nano
-          - openai/gpt-5-nano:batch
-          - openai/gpt-5-pro
-          - openai/gpt-5-pro:batch
           - openai/gpt-5.1
           - openai/gpt-5.1-codex
           - openai/gpt-5.1-codex-max
@@ -2842,7 +2837,6 @@ endpoints:
           - openai/gpt-5.6-terra-pro
           - openai/gpt-5.6-terra-pro:batch
           - openai/gpt-5.6-terra:batch
-          - openai/gpt-5:batch
           - openai/gpt-6-astra
           - openai/gpt-6-astra-pro
           - openai/gpt-6-astra-pro:batch
@@ -2871,6 +2865,8 @@ endpoints:
           - openai/gpt-6.2-sol-pro
           - openai/gpt-6.2-sol-pro:batch
           - openai/gpt-6.2-sol:batch
+          - openai/gpt-6.3-astra
+          - openai/gpt-6.3-astra:batch
           - openai/gpt-audio
           - openai/gpt-audio-mini
           - openai/gpt-chat-latest
@@ -2879,9 +2875,6 @@ endpoints:
           - openai/gpt-oss-20b
           - openai/gpt-oss-20b:batch
           - openai/gpt-oss-safeguard-20b
-          - openai/o3
-          - openai/o3-pro
-          - openai/o3:batch
           - '---OPENROUTER---'
           - openrouter/auto-beta
           - openrouter/auto-code
@@ -2952,7 +2945,6 @@ endpoints:
           - tencent/hy-mt2-1.8b
           - tencent/hy-mt2-30b-a3b
           - tencent/hy-mt2-7b
-          - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
           - '---THEDRUMMER---'
