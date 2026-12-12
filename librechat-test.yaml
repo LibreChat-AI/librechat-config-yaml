@@ -1878,7 +1878,6 @@ endpoints:
           - microsoft/wizardlm-2-8x22b
           - minimax/minimax-01
           - minimax/minimax-latest
-          - minimax/minimax-m2
           - minimax/minimax-m2-her
           - minimax/minimax-m2.1
           - minimax/minimax-m2.5
@@ -1896,22 +1895,16 @@ endpoints:
           - mistralai/ministral-14b-instruct-2512
           - mistralai/ministral-3b-2512
           - mistralai/ministral-8b-2512
-          - mistralai/mistral-large
           - mistralai/mistral-large-4
-          - mistralai/mistral-medium-3
           - mistralai/mistral-medium-3.5
           - mistralai/mistral-medium-3.5:thinking
           - mistralai/mistral-nemo-instruct-2407
-          - mistralai/mistral-saba
           - mistralai/mistral-small-24b-instruct-2501
           - mistralai/mistral-small-3.1-24b-instruct
           - mistralai/mistral-small-3.2-24b-instruct
           - mistralai/mistral-small-4-119b-2603
           - mistralai/mistral-small-4-119b-2603:thinking
-          - mistralai/mixtral-8x22b-instruct-v0.1
           - mlabonne/NeuralDaredevil-8B-abliterated
-          - moondream/moondream3-preview
-          - moondream/moondream3.1-9b-a2b
           - moonshotai/Kimi-K2-Instruct-0905
           - moonshotai/kimi-k2.5
           - moonshotai/kimi-k2.5:thinking
@@ -1925,7 +1918,6 @@ endpoints:
           - moonshotai/kimi-latest
           - nace-ai/drex-max-finance
           - nex-agi/deepseek-v3.1-nex-n1
-          - nex-agi/nex-n2.6
           - nodecode/cyber-v1
           - nothingiisreal/L3.1-70B-Celeste-V0.1-BF16
           - nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
@@ -1944,10 +1936,7 @@ endpoints:
           - openai/gpt-4o-2024-08-06
           - openai/gpt-4o-2024-11-20
           - openai/gpt-4o-mini
-          - openai/gpt-5
           - openai/gpt-5-mini
-          - openai/gpt-5-nano
-          - openai/gpt-5-pro
           - openai/gpt-5.1
           - openai/gpt-5.1-2025-11-13
           - openai/gpt-5.1-codex
@@ -1983,6 +1972,7 @@ endpoints:
           - openai/gpt-6.2-astra-pro
           - openai/gpt-6.2-sol
           - openai/gpt-6.2-sol-pro
+          - openai/gpt-6.3-astra
           - openai/gpt-astra-latest
           - openai/gpt-chat-latest
           - openai/gpt-latest
@@ -1993,7 +1983,6 @@ endpoints:
           - openai/gpt-sol-latest
           - openai/gpt-terra-latest
           - openai/o1
-          - openai/o3
           - orca/orcacyber-ergo-1.0
           - orca/orcacyber-flash-1.0
           - orca/orcacyber-flash-1.0:thinking
@@ -2035,7 +2024,6 @@ endpoints:
           - qwen/qwen2.5-vl-72b-instruct
           - qwen/qwen3-14b
           - qwen/qwen3-235b-a22b-instruct-2507
-          - qwen/qwen3-235b-a22b-thinking-2507
           - qwen/qwen3-30b-a3b
           - qwen/qwen3-30b-a3b-instruct-2507
           - qwen/qwen3-32b
@@ -2579,6 +2567,8 @@ endpoints:
           - openai/gpt-6.2-sol-pro
           - openai/gpt-6.2-sol-pro:batch
           - openai/gpt-6.2-sol:batch
+          - openai/gpt-6.3-astra
+          - openai/gpt-6.3-astra:batch
           - openai/gpt-audio
           - openai/gpt-audio-mini
           - openai/gpt-chat-latest
