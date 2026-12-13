@@ -1206,7 +1206,7 @@ def _reload_all_providers():
         "providers.sambanova", "providers.perplexity", "providers.togetherai",
         "providers.cohere", "providers.unify", "providers.huggingface",
         "providers.ai302", "providers.deepseek", "providers.fireworks",
-        "providers.glhf", "providers.kluster", "providers.mistral",
+        "providers.glhf", "providers.kluster", "providers.lunomi", "providers.mistral",
         "providers.hyperbolic", "providers.xai",
     ]
 
@@ -1218,13 +1218,13 @@ def _reload_all_providers():
 
 
 class TestRegistration:
-    def test_all_20_providers_registered(self):
-        """All 20 providers must be discoverable."""
+    def test_all_21_providers_registered(self):
+        """All 21 providers must be discoverable."""
         registry = _reload_all_providers()
         expected = {
             "302AI", "APIpie", "cohere", "deepseek", "Fireworks",
             "Github Models", "glhf.chat", "groq", "HuggingFace",
-            "Hyperbolic", "Kluster", "Mistral", "NanoGPT", "Nvidia",
+            "Hyperbolic", "Kluster", "Lunomi", "Mistral", "NanoGPT", "Nvidia",
             "OpenRouter", "Perplexity", "SambaNova", "together.ai",
             "Unify", "xai",
         }
@@ -1235,7 +1235,7 @@ class TestRegistration:
 
     def test_registry_count(self):
         registry = _reload_all_providers()
-        assert len(registry) == 20
+        assert len(registry) == 21
 
 
 class TestNoDuplicates:
@@ -1275,7 +1275,7 @@ class TestAllProviderNames:
         expected_names = {
             "302AI", "APIpie", "cohere", "deepseek", "Fireworks",
             "Github Models", "glhf.chat", "groq", "HuggingFace",
-            "Hyperbolic", "Kluster", "Mistral", "NanoGPT", "Nvidia",
+            "Hyperbolic", "Kluster", "Lunomi", "Mistral", "NanoGPT", "Nvidia",
             "OpenRouter", "Perplexity", "SambaNova", "together.ai",
             "Unify", "xai",
         }
