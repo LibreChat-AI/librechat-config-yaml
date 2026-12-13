@@ -767,6 +767,76 @@ class TestOpenRouterFetcher:
 
 
 # ---------------------------------------------------------------------------
+# Morse
+# ---------------------------------------------------------------------------
+
+class TestMorseFetcher:
+    def _make(self):
+        from providers.morse import MorseFetcher
+        return MorseFetcher()
+
+    def test_morse_provider_name(self):
+        from providers.morse import MorseFetcher
+        assert MorseFetcher.provider_name == "Morse"
+
+    def test_morse_get_api_key_returns_none(self):
+        fetcher = self._make()
+        assert fetcher.get_api_key() is None
+
+    def test_morse_fetch_success(self):
+        from providers.morse import MorseFetcher
+        fetcher = self._make()
+        mock_resp = MagicMock()
+        mock_resp.json.return_value = {
+            "data": [
+                {"id": "z-ai/glm-5.3-uncensored"},
+                {"id": "deepseek/deepseek-v4.1-flash"},
+            ]
+        }
+
+        with patch.object(MorseFetcher, "_http_get", return_value=mock_resp):
+            result = fetcher.fetch_models()
+
+        assert result.status == FetchStatus.SUCCESS
+        assert "z-ai/glm-5.3-uncensored" in result.models
+        assert "deepseek/deepseek-v4.1-flash" in result.models
+
+    def test_morse_uses_v1_endpoint(self):
+        from providers.morse import MorseFetcher
+        fetcher = self._make()
+        mock_resp = MagicMock()
+        mock_resp.json.return_value = {"data": [{"id": "test-model"}]}
+
+        with patch.object(MorseFetcher, "_http_get", return_value=mock_resp) as mock_http_get:
+            fetcher.fetch_models()
+
+        url_arg = mock_http_get.call_args[0][0]
+        assert url_arg == "https://inference.trymorse.ai/v1/models"
+
+    def test_morse_post_process(self):
+        fetcher = self._make()
+        assert fetcher.post_process(["b", "a", "a"]) == ["a", "b"]
+
+    def test_morse_post_process_skips_excluded_namespaces(self):
+        fetcher = self._make()
+        result = fetcher.post_process(
+            ["google/gemma-4-26b-a4b-uncensored", "abliteration/x", "sao10k/y"]
+        )
+        assert result == ["google/gemma-4-26b-a4b-uncensored"]
+
+    def test_morse_malformed_response(self):
+        from providers.morse import MorseFetcher
+        fetcher = self._make()
+        mock_resp = MagicMock()
+        mock_resp.json.return_value = {"wrong": "format"}
+
+        with patch.object(MorseFetcher, "_http_get", return_value=mock_resp):
+            result = fetcher.fetch_models()
+
+        assert result.status == FetchStatus.PARSE_ERROR
+
+
+# ---------------------------------------------------------------------------
 # NanoGPT
 # ---------------------------------------------------------------------------
 
@@ -1207,7 +1277,7 @@ def _reload_all_providers():
         "providers.cohere", "providers.unify", "providers.huggingface",
         "providers.ai302", "providers.deepseek", "providers.fireworks",
         "providers.glhf", "providers.kluster", "providers.mistral",
-        "providers.hyperbolic", "providers.xai",
+        "providers.hyperbolic", "providers.xai", "providers.morse",
     ]
 
     modules = [importlib.import_module(name) for name in provider_module_names]
@@ -1218,13 +1288,13 @@ def _reload_all_providers():
 
 
 class TestRegistration:
-    def test_all_20_providers_registered(self):
-        """All 20 providers must be discoverable."""
+    def test_all_21_providers_registered(self):
+        """All 21 providers must be discoverable."""
         registry = _reload_all_providers()
         expected = {
             "302AI", "APIpie", "cohere", "deepseek", "Fireworks",
             "Github Models", "glhf.chat", "groq", "HuggingFace",
-            "Hyperbolic", "Kluster", "Mistral", "NanoGPT", "Nvidia",
+            "Hyperbolic", "Kluster", "Mistral", "Morse", "NanoGPT", "Nvidia",
             "OpenRouter", "Perplexity", "SambaNova", "together.ai",
             "Unify", "xai",
         }
@@ -1235,7 +1305,7 @@ class TestRegistration:
 
     def test_registry_count(self):
         registry = _reload_all_providers()
-        assert len(registry) == 20
+        assert len(registry) == 21
 
 
 class TestNoDuplicates:
@@ -1275,7 +1345,7 @@ class TestAllProviderNames:
         expected_names = {
             "302AI", "APIpie", "cohere", "deepseek", "Fireworks",
             "Github Models", "glhf.chat", "groq", "HuggingFace",
-            "Hyperbolic", "Kluster", "Mistral", "NanoGPT", "Nvidia",
+            "Hyperbolic", "Kluster", "Mistral", "Morse", "NanoGPT", "Nvidia",
             "OpenRouter", "Perplexity", "SambaNova", "together.ai",
             "Unify", "xai",
         }
