@@ -1346,6 +1346,7 @@ endpoints:
           - nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
           - openai/gpt-oss-120b
           - openai/gpt-oss-20b
+          - orcarouter/Qwen4-35B-A3B-abliterated-GGUF
           - ornith-ai/Ornith-1.5-35B-A3B-GGUF
           - ornith-ai/Ornith-1.5-9B-GGUF
           - prism-ml/Ternary-Bonsai-2-27B-gguf
@@ -1820,7 +1821,6 @@ endpoints:
           - meta/muse-spark-open
           - meta/muse-wonder
           - microsoft/wizardlm-2-8x22b
-          - minimax/minimax-01
           - minimax/minimax-latest
           - minimax/minimax-m2-her
           - minimax/minimax-m2.1
@@ -1830,6 +1830,7 @@ endpoints:
           - minimax/minimax-m3.1-flash
           - minimax/minimax-m3:thinking
           - minimax/minimax-m4
+          - minimax/minimax-m4-highspeed
           - mistral-code-agent-latest
           - mistral-code-latest
           - mistralai/codestral-2508
@@ -1945,9 +1946,6 @@ endpoints:
           - orca/orcacyber-ultra-1.0
           - orca/orcacyber-zero-1.0
           - orca/orcacyber-zero-1.5
-          - ornith-ai/ornith-1.5-122b
-          - ornith-ai/ornith-1.5-35b-a3b
-          - ornith-ai/ornith-1.5-35b-a3b:thinking
           - paperinstruments/ultramarine-1-flash
           - particle-ai/particle-1
           - perceptron/perceptron-mk1
@@ -2057,7 +2055,6 @@ endpoints:
           - sicariussicariistuff/assistant-pepe-32b
           - soob3123/GrayLine-Qwen3-8B
           - soob3123/Veiled-Calla-12B
-          - speakleash/bielik-11b-v3.0-instruct
           - stealth/space-bunny-alpha
           - stepfun/step-3.7-flash:thinking
           - stepfun/step-5
@@ -2099,8 +2096,6 @@ endpoints:
           - x-ai/grok-4.6
           - x-ai/grok-4.7
           - x-ai/grok-latest
-          - xiaomi/mimo-v2.5
-          - xiaomi/mimo-v2.5:thinking
           - xiaomi/mimo-v2.6-flash
           - xiaomi/mimo-v2.6-flash-abliterated
           - xiaomi/mimo-v2.6-flash-uncensored
@@ -2225,7 +2220,9 @@ endpoints:
           - nvidia/nemotron-3.5-super-vl:free
           - recursive/flint-v1.1:free
           - scaledown/toolcall:free
+          - z-ai/glm-5.3:free
           - ~recursive/flint-latest:free
+          - ~z-ai/glm-latest:free
           - '---AION-LABS---'
           - aion-labs/aion-2.0
           - aion-labs/aion-3.0
@@ -2303,6 +2300,7 @@ endpoints:
           - deepseek/deepseek-v4.1-flash-1017
           - deepseek/deepseek-v4.1-flash-1017:batch
           - deepseek/deepseek-v4.1-flash-1017:tee
+          - deepseek/deepseek-v4.1-flash-1214
           - deepseek/deepseek-v4.1-flash:batch
           - '---GOOGLE---'
           - google/gemini-2.5-flash-image
