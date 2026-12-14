@@ -1738,6 +1738,7 @@ endpoints:
           - nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
           - openai/gpt-oss-120b
           - openai/gpt-oss-20b
+          - orcarouter/Qwen4-35B-A3B-abliterated-GGUF
           - ornith-ai/Ornith-1.5-35B-A3B-GGUF
           - ornith-ai/Ornith-1.5-9B-GGUF
           - prism-ml/Ternary-Bonsai-2-27B-gguf
@@ -1938,19 +1939,24 @@ endpoints:
           - Steelskull/L3.3-MS-Nevoria-70b
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v4.1-flash
+          - TEE/deepseek-v4.1-flash-1017-uncensored
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
           - TEE/gemma4-31b:thinking
+          - TEE/glm-5.2
+          - TEE/glm-5.2:thinking
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
           - TEE/inkling-2-small
+          - TEE/kimi-k3
           - TEE/kimi-k3.1-pro
           - TEE/llama3-3-70b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
+          - TEE/qwen3.8-27b-uncensored-fp8
           - TEE/qwen4-35b-a3b-uncensored
           - abacusai/Dracarys-72B-Instruct
           - abliteration-ai/abliterated-model
@@ -2418,7 +2424,6 @@ endpoints:
           - sicariussicariistuff/assistant-pepe-32b
           - soob3123/GrayLine-Qwen3-8B
           - soob3123/Veiled-Calla-12B
-          - speakleash/bielik-11b-v3.0-instruct
           - stepfun/step-3.7-flash:thinking
           - stepfun/step-5
           - stepfun/step-5-preview
