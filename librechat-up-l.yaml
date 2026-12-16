@@ -1574,6 +1574,7 @@ endpoints:
         default:
           - accounts/fireworks/models/deepseek-v4p1-flash
           - accounts/fireworks/models/deepseek-v4p1-flash-1017
+          - accounts/fireworks/models/deepseek-v4p1-flash-1214
           - accounts/fireworks/models/ember-1
           - accounts/fireworks/models/glm-5p3
           - accounts/fireworks/models/glm-5p3-flash
@@ -1595,6 +1596,10 @@ endpoints:
           - accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot
           - accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast
           - accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot
+          - accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot
+          - accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast
+          - accounts/fireworks/routers/deepseek-v4p1-flash-1214-us
+          - accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot
           - accounts/fireworks/routers/deepseek-v4p1-flash-spot
           - accounts/fireworks/routers/deepseek-v4p1-flash-us-spot
           - accounts/fireworks/routers/ember-1-spot
@@ -2076,6 +2081,8 @@ endpoints:
           - deepseek/deepseek-v4.1-flash-1017:thinking
           - deepseek/deepseek-v4.1-flash-1214
           - deepseek/deepseek-v4.1-flash-1214-abliterated
+          - deepseek/deepseek-v4.1-flash-1214-uncensored
+          - deepseek/deepseek-v4.1-flash-1214-uncensored:thinking
           - deepseek/deepseek-v4.1-flash-1214:thinking
           - deepseek/deepseek-v4.1-flash-abliterated
           - deepseek/deepseek-v4.1-flash-uncensored
@@ -2131,6 +2138,7 @@ endpoints:
           - google/gemini-4-neon
           - google/gemini-flash-latest
           - google/gemini-flash-lite-latest
+          - google/gemini-nano-banana-3
           - google/gemini-pro-latest
           - google/gemma-4-26b-a4b-it
           - google/gemma-4-26b-a4b-it-cybersecurity
@@ -2173,7 +2181,8 @@ endpoints:
           - liquid/lfm-2.5-24b-a2b
           - longcat-2.0
           - longcat-2.0:thinking
-          - lyber/deepseek-v4.1-flash-1017-abliterated
+          - lyber/deepseek-v4.1-flash-1214-abliterated
+          - lyber/deepseek-v4.1-flash-1214-abliterated:thinking
           - lyber/ergo-abliterated
           - lyber/kimi-k3.1-pro-abliterated
           - lyber/ling-3.1-flash-abliterated
@@ -2257,6 +2266,7 @@ endpoints:
           - nvidia/nemotron-3.5-lightning
           - nvidia/nemotron-3.5-lightning:thinking
           - nvidia/nemotron-3.5-super-vl
+          - obliteratus/kimi-k3.1-pro-obliterated
           - openai/gpt-4.1
           - openai/gpt-4.1-mini
           - openai/gpt-4o
@@ -2307,6 +2317,8 @@ endpoints:
           - openai/gpt-sol-latest
           - openai/gpt-terra-latest
           - openai/o1
+          - openuncensored/deepseek-v4.1-flash-1214-uncensored
+          - openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking
           - orca/orcacyber-ergo-1.0
           - orca/orcacyber-flash-1.0
           - orca/orcacyber-flash-1.0:thinking
@@ -2333,8 +2345,6 @@ endpoints:
           - phi-4-mini-instruct
           - phi-4-multimodal-instruct
           - pokee-isaac
-          - pqhaz/DeepSeek-V4.1-Flash-1017-heretic
-          - pqhaz/DeepSeek-V4.1-Flash-1017-heretic:thinking
           - prism-ml/ternary-bonsai-2-27b
           - prism-ml/ternary-bonsai-2-9b
           - qwen/qwen-2.5-72b-instruct
@@ -2635,6 +2645,7 @@ endpoints:
           - nvidia/nemotron-3.5-lightning:free
           - nvidia/nemotron-3.5-super-vl:free
           - recursive/flint-v1.1:free
+          - scaledown/toolcall-fast:free
           - scaledown/toolcall:free
           - z-ai/glm-5.3:free
           - ~recursive/flint-latest:free
@@ -2717,6 +2728,7 @@ endpoints:
           - deepseek/deepseek-v4.1-flash-1017:batch
           - deepseek/deepseek-v4.1-flash-1017:tee
           - deepseek/deepseek-v4.1-flash-1214
+          - deepseek/deepseek-v4.1-flash-1214:batch
           - deepseek/deepseek-v4.1-flash:batch
           - '---GOOGLE---'
           - google/gemini-2.5-flash-image
@@ -2771,7 +2783,6 @@ endpoints:
           - google/lyria-3-pro-preview
           - '---INCLUSIONAI---'
           - inclusionai/ling-3.0-flash
-          - inclusionai/ling-3.0-flash-vl
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
           - inclusionai/ling-3.2-flash
@@ -2989,6 +3000,7 @@ endpoints:
           - qwen/qwen3.8-27b:batch
           - qwen/qwen3.8-27b:tee
           - qwen/qwen3.8-flash
+          - qwen/qwen3.8-flash-next
           - qwen/qwen3.8-max-0902
           - qwen/qwen3.8-max-0902:batch
           - qwen/qwen3.8-max-prime
@@ -3097,6 +3109,7 @@ endpoints:
           - ibm-granite/granite-4.2-8b
           - inference-net/schematron-v2-small
           - inference-net/schematron-v2-turbo
+          - juice/juice-1
           - kt/midm-k-3.0-pro
           - liquid/lfm-2.5-24b-a2b
           - liquid/lfm-3-1.7b
