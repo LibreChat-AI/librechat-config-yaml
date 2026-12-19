@@ -1942,10 +1942,15 @@ endpoints:
           - Sao10K/L3.3-70B-Euryale-v2.3
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v4.1-flash
+          - TEE/deepseek-v4.1-flash-1214
+          - TEE/deepseek-v4.1-flash-1214-uncensored
+          - TEE/deepseek-v4.1-flash-1214:thinking
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
           - TEE/gemma4-31b:thinking
+          - TEE/glm-5.2
+          - TEE/glm-5.2:thinking
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
@@ -1953,6 +1958,7 @@ endpoints:
           - TEE/inkling-2-small
           - TEE/kimi-k3.1-pro
           - TEE/llama3-3-70b
+          - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
           - TEE/qwen4-35b-a3b-uncensored
@@ -2009,7 +2015,6 @@ endpoints:
           - anthropic/claude-sonnet-5:thinking
           - anthropic/claude-sonnet-latest
           - astorias/kimi-k3.1-pro-uncensored
-          - astorias/kimi-k3.1-pro-uncensored:non-zdr
           - auto-model
           - auto-model-basic
           - auto-model-premium
@@ -2114,6 +2119,7 @@ endpoints:
           - google/gemini-3.8-flash
           - google/gemini-4-argon
           - google/gemini-4-carbon
+          - google/gemini-4-helium
           - google/gemini-4-hydrogen
           - google/gemini-4-neon
           - google/gemini-flash-latest
@@ -2126,6 +2132,7 @@ endpoints:
           - google/gemma-4-31b-it
           - google/gemma-4-31b-it:thinking
           - heabsy/cyberheabsy
+          - heabsy/deepseek-v4.1-flash-1214-uncensored
           - heabsy/qwen3.8-27b-uncensored-fast
           - heabsy/qwen4-35b-a3b-unc-fast
           - hemmingway/hemmingway-1
@@ -2202,6 +2209,7 @@ endpoints:
           - mistralai/ministral-14b-instruct-2512
           - mistralai/ministral-3b-2512
           - mistralai/ministral-8b-2512
+          - mistralai/mistral-5-nano
           - mistralai/mistral-large-4
           - mistralai/mistral-medium-3.5
           - mistralai/mistral-medium-3.5:thinking
@@ -2399,14 +2407,10 @@ endpoints:
           - reka/reka-flash-3
           - relace/relace-apply-3
           - relace/relace-search
-          - ricursiveai/ripple-65b-preview
           - routerhub/gemma-4-26b-uncensored
           - routerhub/glm-5.3-flash-uncensored-roleplay
           - routerhub/qwen4-abliterated
           - routerhub/qwen4-uncensored-roleplay
-          - sakana/fugu-max
-          - sakana/fugu-ultra
-          - sakana/fugu-ultra-v1.1
           - sarvam-105b
           - scaledown/toolcall
           - shisa-ai/shisa-v2-llama3.3-70b
@@ -2701,6 +2705,7 @@ endpoints:
           - deepseek/deepseek-v4.1-flash-1017:tee
           - deepseek/deepseek-v4.1-flash-1214
           - deepseek/deepseek-v4.1-flash-1214:batch
+          - deepseek/deepseek-v4.1-flash-1214:tee
           - deepseek/deepseek-v4.1-flash:batch
           - '---GOOGLE---'
           - google/gemini-2.5-flash-image
@@ -2738,6 +2743,8 @@ endpoints:
           - google/gemini-4-hydrogen:batch
           - google/gemini-4-neon
           - google/gemini-4-neon:batch
+          - google/gemini-helium
+          - google/gemini-helium:batch
           - google/gemini-nano-banana-2.1
           - google/gemini-nano-banana-2.1:batch
           - google/gemini-nano-banana-3
@@ -2815,6 +2822,7 @@ endpoints:
           - moonshotai/kimi-k3.1-pro
           - moonshotai/kimi-k3.1-pro:batch
           - moonshotai/kimi-k3:batch
+          - moonshotai/kimi-k3:tee
           - '---MORPH---'
           - morph/morph-v3-fast
           - morph/morph-v3-large
@@ -3057,9 +3065,13 @@ endpoints:
           - '---~GOOGLE---'
           - ~google/gemini-carbon-latest
           - ~google/gemini-flash-latest
-          - ~google/gemini-hydrogen-latest
+          - ~google/gemini-helium-latest
           - ~google/gemini-neon-latest
           - ~google/gemini-pro-latest
+          - '---~MOONSHOTAI---'
+          - ~moonshotai/kimi-latest
+          - ~moonshotai/kimi-latest:tee
+          - ~moonshotai/kimi-pro-latest
           - '---~OPENAI---'
           - ~openai/gpt-astra-latest
           - ~openai/gpt-luna-latest
@@ -3087,6 +3099,7 @@ endpoints:
           - liquid/lfm-3-1.7b
           - microsoft/phi-4
           - motif-technologies/motif-3
+          - nex-agi/nex-ic
           - nousresearch/hermes-4-405b
           - particle-ai/particle-1
           - perceptron/perceptron-mk1
@@ -3108,8 +3121,6 @@ endpoints:
           - tngtech/deepseek-r1t2-chimera
           - typesafe/jev-router
           - writer/palmyra-x5
-          - ~moonshotai/kimi-latest
-          - ~moonshotai/kimi-pro-latest
           - ~unbiased/pareto-latest
           - ~x-ai/grok-latest
         fetch: false
