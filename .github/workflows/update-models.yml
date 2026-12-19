@@ -60,6 +60,7 @@ jobs:
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
           PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
           SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+          THEROUTER_API_KEY: ${{ secrets.THEROUTER_API_KEY }}
           TOGETHERAI_API_KEY: ${{ secrets.TOGETHERAI_API_KEY }}
           UNIFY_API_KEY: ${{ secrets.UNIFY_API_KEY }}
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}

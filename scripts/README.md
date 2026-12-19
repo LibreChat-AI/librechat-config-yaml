@@ -105,6 +105,7 @@ This repository includes automated daily model updates via GitHub Actions.
    OPENROUTER_KEY
    PERPLEXITY_API_KEY
    SAMBANOVA_API_KEY
+   THEROUTER_API_KEY
    TOGETHERAI_API_KEY
    UNIFY_API_KEY
    XAI_API_KEY

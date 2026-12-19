@@ -59,6 +59,7 @@ Contributions are welcome!
 | OpenRouter | https://openrouter.ai/ |
 | Perplexity | https://docs.perplexity.ai/docs/getting-started |
 | SambaNova | https://cloud.sambanova.ai/apis |
+| TheRouter | https://dashboard.therouter.ai/api-keys |
 | TogetherAI | https://www.together.ai/ |
 | Unify | https://unify.ai/ |
 | X.AI (Grok) | https://api.x.ai/ |
