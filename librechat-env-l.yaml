@@ -1569,6 +1569,7 @@ endpoints:
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
           - abliteration-ai/abliterated-model-large-flash
+          - abliteration-ai/abliterated-model-large-flash-v2
           - abliteration-ai/abliterated-model-large-v2
           - aion-labs/aion-2.0
           - aion-labs/aion-3.0
@@ -1636,12 +1637,11 @@ endpoints:
           - claw-low
           - claw-medium
           - cloudflare/clef
+          - cloudflare/clef-2
           - cloudflare/clef-flash
           - cloudflare/clef-omni
           - cohere/command-r-plus-08-2024
           - command-a-reasoning-08-2025
-          - coralbricks/deepseek-v4.1-flash-abliterated
-          - creekside/qwen4-35b-a3b-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored:thinking
           - dealignai/qwen4-35b-a3b-abliterated
@@ -1804,6 +1804,7 @@ endpoints:
           - meta-llama/llama-4-scout
           - meta/muse-ember
           - meta/muse-ember-1.1
+          - meta/muse-glimmer-1.5
           - meta/muse-glimmer-30b
           - meta/muse-spark-1.1
           - meta/muse-spark-1.2
@@ -1830,6 +1831,7 @@ endpoints:
           - mistralai/ministral-14b-instruct-2512
           - mistralai/ministral-3b-2512
           - mistralai/ministral-8b-2512
+          - mistralai/mistral-5-flash
           - mistralai/mistral-5-nano
           - mistralai/mistral-large-4
           - mistralai/mistral-medium-3.5
@@ -1952,6 +1954,7 @@ endpoints:
           - phi-4-mini-instruct
           - phi-4-multimodal-instruct
           - pokee-isaac
+          - prime-intellect/intellect-4
           - prism-ml/ternary-bonsai-2-27b
           - prism-ml/ternary-bonsai-2-9b
           - qwen/qwen-2.5-72b-instruct
@@ -2352,6 +2355,7 @@ endpoints:
           - '---META---'
           - meta/muse-ember
           - meta/muse-ember-1.1
+          - meta/muse-glimmer-1.5
           - meta/muse-glimmer-30b
           - meta/muse-glimmer-30b:batch
           - meta/muse-spark-1.1
@@ -2568,6 +2572,7 @@ endpoints:
           - qwen/qwen3.8-max-prime
           - qwen/qwen3.8-omni-flash
           - qwen/qwen4-35b-a3b
+          - qwen/qwen4-35b-a3b:batch
           - qwen/qwen4-35b-a3b:tee
           - qwen/qwen4-max
           - '---SAKANA---'
