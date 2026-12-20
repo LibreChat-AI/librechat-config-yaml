@@ -1612,6 +1612,7 @@ endpoints:
           - accounts/fireworks/routers/glm-5p3-flash-flex
           - accounts/fireworks/routers/glm-5p3-flash-flex-spot
           - accounts/fireworks/routers/glm-5p3-flash-spot
+          - accounts/fireworks/routers/glm-5p3-flash-ultrafast
           - accounts/fireworks/routers/glm-5p3-flash-us-spot
           - accounts/fireworks/routers/glm-5p3-flex
           - accounts/fireworks/routers/glm-5p3-flex-spot
@@ -1962,18 +1963,18 @@ endpoints:
           - TEE/deepseek-v4.1-flash-1214
           - TEE/deepseek-v4.1-flash-1214-uncensored
           - TEE/deepseek-v4.1-flash-1214:thinking
+          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
           - TEE/gemma4-31b:thinking
-          - TEE/glm-5.2
-          - TEE/glm-5.2:thinking
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
           - TEE/inkling-2-small
           - TEE/kimi-k3.1-pro
+          - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
           - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
@@ -2047,8 +2048,6 @@ endpoints:
           - claw-medium
           - cohere/command-r-plus-08-2024
           - command-a-reasoning-08-2025
-          - coralbricks/deepseek-v4.1-flash-abliterated
-          - creekside/qwen4-35b-a3b-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored:thinking
           - dealignai/qwen4-35b-a3b-abliterated
@@ -2201,6 +2200,7 @@ endpoints:
           - meta-llama/llama-4-scout
           - meta/muse-ember
           - meta/muse-ember-1.1
+          - meta/muse-glimmer-1.5
           - meta/muse-glimmer-30b
           - meta/muse-spark-1.1
           - meta/muse-spark-1.2
@@ -2226,6 +2226,7 @@ endpoints:
           - mistralai/ministral-14b-instruct-2512
           - mistralai/ministral-3b-2512
           - mistralai/ministral-8b-2512
+          - mistralai/mistral-5-flash
           - mistralai/mistral-5-nano
           - mistralai/mistral-large-4
           - mistralai/mistral-medium-3.5
@@ -2346,6 +2347,7 @@ endpoints:
           - phi-4-mini-instruct
           - phi-4-multimodal-instruct
           - pokee-isaac
+          - prime-intellect/intellect-4
           - prism-ml/ternary-bonsai-2-27b
           - prism-ml/ternary-bonsai-2-9b
           - qwen/qwen-2.5-72b-instruct
@@ -2477,12 +2479,8 @@ endpoints:
           - yetalabs/kimi-k3.1-pro-abliterated
           - z-ai/GLM-4.5-Air
           - z-ai/GLM-4.5-Air:thinking
-          - z-ai/GLM-4.5:thinking
           - z-ai/GLM-4.6-turbo
           - z-ai/GLM-4.6-turbo:thinking
-          - z-ai/glm-4.5
-          - z-ai/glm-4.5v
-          - z-ai/glm-4.5v:thinking
           - z-ai/glm-4.6
           - z-ai/glm-4.6-original
           - z-ai/glm-4.6:thinking
@@ -2497,7 +2495,6 @@ endpoints:
           - z-ai/glm-5
           - z-ai/glm-5-original
           - z-ai/glm-5-original:thinking
-          - z-ai/glm-5-turbo
           - z-ai/glm-5.1
           - z-ai/glm-5.1:thinking
           - z-ai/glm-5.2
@@ -2637,6 +2634,7 @@ endpoints:
           - nvidia/nemotron-3-ultra-550b-a55b:free
           - nvidia/nemotron-3.5-lightning:free
           - nvidia/nemotron-3.5-super-vl:free
+          - prime-intellect/intellect-4:free
           - recursive/flint-v1.1:free
           - scaledown/toolcall-fast:free
           - scaledown/toolcall:free
@@ -2652,6 +2650,7 @@ endpoints:
           - aion-labs/aion-rp-llama-3.1-8b
           - '---AMAZON---'
           - amazon/ergo-1.0
+          - amazon/ergo-1.0:batch
           - amazon/ergo-1.0:tee
           - amazon/nova-2-lite-v1
           - amazon/nova-lite-v1
@@ -2787,6 +2786,7 @@ endpoints:
           - '---META---'
           - meta/muse-ember
           - meta/muse-ember-1.1
+          - meta/muse-glimmer-1.5
           - meta/muse-glimmer-30b
           - meta/muse-glimmer-30b:batch
           - meta/muse-spark-1.1
@@ -3003,6 +3003,7 @@ endpoints:
           - qwen/qwen3.8-max-prime
           - qwen/qwen3.8-omni-flash
           - qwen/qwen4-35b-a3b
+          - qwen/qwen4-35b-a3b:batch
           - qwen/qwen4-35b-a3b:tee
           - qwen/qwen4-max
           - '---SAKANA---'
@@ -3047,15 +3048,12 @@ endpoints:
           - xiaomi/mimo-v2.6-pro
           - xiaomi/mimo-v2.6-pro-ultraspeed
           - '---Z-AI---'
-          - z-ai/glm-4.5
           - z-ai/glm-4.5-air
-          - z-ai/glm-4.5v
           - z-ai/glm-4.6
           - z-ai/glm-4.6v
           - z-ai/glm-4.7
           - z-ai/glm-4.7-flash
           - z-ai/glm-5
-          - z-ai/glm-5-turbo
           - z-ai/glm-5.1
           - z-ai/glm-5.1:tee
           - z-ai/glm-5.2
@@ -3121,6 +3119,7 @@ endpoints:
           - particle-ai/particle-1
           - perceptron/perceptron-mk1
           - perceptron/perceptron-mk1.5
+          - prime-intellect/intellect-4
           - prism-ml/ternary-bonsai-2-27b
           - prism-ml/ternary-bonsai-2-9b
           - radixark/daisyrose-27b
