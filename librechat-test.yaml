@@ -1705,8 +1705,6 @@ endpoints:
           - deepcogito/cogito-v1-preview-qwen-32B
           - deepseek-ai/DeepSeek-R1-0528
           - deepseek-ai/DeepSeek-V3.1
-          - deepseek-ai/DeepSeek-V3.1-Terminus
-          - deepseek-ai/DeepSeek-V3.1-Terminus:thinking
           - deepseek-ai/DeepSeek-V3.1:thinking
           - deepseek-ai/deepseek-v3.2-exp
           - deepseek-ai/deepseek-v3.2-exp-thinking
@@ -2652,6 +2650,7 @@ endpoints:
           - thinkingmachines/inkling-2-mini
           - thinkingmachines/inkling-2-mini:tee
           - thinkingmachines/inkling-2-small
+          - thinkingmachines/inkling-2-small:tee
           - thinkingmachines/inkling-small
           - thinkingmachines/inkling-small:batch
           - '---UPSTAGE---'
