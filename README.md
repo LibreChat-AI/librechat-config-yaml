@@ -53,6 +53,7 @@ Contributions are welcome!
 | HuggingFace | https://huggingface.co/settings/tokens |
 | Hyperbolic | https://app.hyperbolic.xyz/ |
 | Kluster | https://platform.kluster.ai/apikeys |
+| Lunomi | https://lunomi.io/keys |
 | Mistral | https://mistral.ai/ |
 | NanoGPT | https://nano-gpt.com/api |
 | NVIDIA | https://build.nvidia.com/explore/discover |

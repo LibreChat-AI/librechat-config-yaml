@@ -1762,6 +1762,22 @@ endpoints:
       modelDisplayLabel: 'Kluster'
       iconURL: "https://platform.kluster.ai/cropped-fav-1-144x144.png"
 
+    # Lunomi API
+    # Model list: https://lunomi.io/pricing.json
+    - name: "Lunomi"
+      apiKey: "${LUNOMI_API_KEY}"
+      baseURL: "https://api.lunomi.io/v1"
+      models:
+        default:
+          - deepseek-v4.1-flash-uncensored
+          - deepseek-v4.1-flash-uncensored-nothink
+          - qwen4-35b-a3b-uncensored
+          - qwen4-35b-a3b-uncensored-nothink
+        fetch: false
+      titleConvo: false
+      summarize: false
+      modelDisplayLabel: "Lunomi"
+
     # Mistral AI API
     # Model list: https://docs.mistral.ai/getting-started/models/
     - name: "Mistral"
