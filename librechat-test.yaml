@@ -1946,7 +1946,6 @@ endpoints:
           - TEE/deepseek-v4.1-flash-1214
           - TEE/deepseek-v4.1-flash-1214-uncensored
           - TEE/deepseek-v4.1-flash-1214:thinking
-          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
@@ -1966,6 +1965,7 @@ endpoints:
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
           - abliteration-ai/abliterated-model-large-flash
+          - abliteration-ai/abliterated-model-large-flash-v2
           - abliteration-ai/abliterated-model-large-v2
           - aion-labs/aion-2.0
           - aion-labs/aion-3.0
@@ -2036,8 +2036,6 @@ endpoints:
           - dealignai/qwen4-35b-a3b-abliterated
           - deepseek-ai/DeepSeek-R1-0528
           - deepseek-ai/DeepSeek-V3.1
-          - deepseek-ai/DeepSeek-V3.1-Terminus
-          - deepseek-ai/DeepSeek-V3.1-Terminus:thinking
           - deepseek-ai/DeepSeek-V3.1:thinking
           - deepseek-ai/deepseek-v3.2-exp
           - deepseek-ai/deepseek-v3.2-exp-thinking
