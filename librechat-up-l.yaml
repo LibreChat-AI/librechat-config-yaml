@@ -1963,6 +1963,7 @@ endpoints:
           - TEE/deepseek-v4.1-flash-1214
           - TEE/deepseek-v4.1-flash-1214-uncensored
           - TEE/deepseek-v4.1-flash-1214:thinking
+          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
@@ -1978,6 +1979,7 @@ endpoints:
           - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
+          - TEE/qwen3.8-27b-uncensored-fp8
           - TEE/qwen4-35b-a3b-uncensored
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -2681,6 +2683,7 @@ endpoints:
           - anthropic/claude-opus-5
           - anthropic/claude-opus-5.5
           - anthropic/claude-opus-5.5:batch
+          - anthropic/claude-opus-5.6
           - anthropic/claude-opus-5:batch
           - anthropic/claude-sonnet-4.5
           - anthropic/claude-sonnet-4.6
@@ -2688,6 +2691,7 @@ endpoints:
           - anthropic/claude-sonnet-5
           - anthropic/claude-sonnet-5.5
           - anthropic/claude-sonnet-5.5:batch
+          - anthropic/claude-sonnet-5.6
           - anthropic/claude-sonnet-5:batch
           - '---BYTEDANCE-SEED---'
           - bytedance-seed/seed-2-1-turbo
@@ -2836,6 +2840,7 @@ endpoints:
           - moonshotai/kimi-k3
           - moonshotai/kimi-k3.1-pro
           - moonshotai/kimi-k3.1-pro:batch
+          - moonshotai/kimi-k3.1-pro:tee
           - moonshotai/kimi-k3:batch
           - moonshotai/kimi-k3:tee
           - '---MORPH---'
@@ -2928,6 +2933,7 @@ endpoints:
           - openai/gpt-6.2-astra-pro
           - openai/gpt-6.2-astra-pro:batch
           - openai/gpt-6.2-astra:batch
+          - openai/gpt-6.2-cyber
           - openai/gpt-6.2-sol
           - openai/gpt-6.2-sol-pro
           - openai/gpt-6.2-sol-pro:batch
@@ -3024,6 +3030,7 @@ endpoints:
           - thinkingmachines/inkling-2-mini
           - thinkingmachines/inkling-2-mini:tee
           - thinkingmachines/inkling-2-small
+          - thinkingmachines/inkling-2-small:tee
           - thinkingmachines/inkling-small
           - thinkingmachines/inkling-small:batch
           - '---UPSTAGE---'
@@ -3063,6 +3070,7 @@ endpoints:
           - z-ai/glm-5.3-flashx-legal
           - z-ai/glm-5.3-prime
           - z-ai/glm-5.3:batch
+          - z-ai/glm-5.3:tee
           - z-ai/glm-5.4
           - z-ai/glm-5v-turbo
           - '---~ANTHROPIC---'
@@ -3085,6 +3093,7 @@ endpoints:
           - ~moonshotai/kimi-latest
           - ~moonshotai/kimi-latest:tee
           - ~moonshotai/kimi-pro-latest
+          - ~moonshotai/kimi-pro-latest:tee
           - '---~OPENAI---'
           - ~openai/gpt-astra-latest
           - ~openai/gpt-luna-latest
@@ -3095,6 +3104,7 @@ endpoints:
           - ~z-ai/glm-flash-latest
           - ~z-ai/glm-flash-latest:tee
           - ~z-ai/glm-latest
+          - ~z-ai/glm-latest:tee
           - '---OTHERS---'
           - baidu/ernie-5.5-flash-preview
           - baidu/ernie-light-dt-1.0-intl
@@ -3132,6 +3142,7 @@ endpoints:
           - scaledown/summarize
           - stepfun/step-3.7-flash
           - stepfun/step-5
+          - subquadratic/subq-savant-1.5
           - tngtech/deepseek-r1t2-chimera
           - typesafe/jev-router
           - writer/palmyra-x5
