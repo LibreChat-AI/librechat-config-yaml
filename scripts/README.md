@@ -240,6 +240,7 @@ The tool can update model lists from:
 - Hyperbolic
 - Kluster
 - Mistral
+- ModelFold — optional catalog refresh via `GET https://modelfold.ai/v1/models` with `MODELFOLD_API_KEY`. The preset is restricted to the supported text-chat model; refreshing it does not generate text.
 - NanoGPT
 - Nvidia
 - OpenRouter

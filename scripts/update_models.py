@@ -280,8 +280,8 @@ def save_yaml_file(file_path, data):
             except OSError:
                 pass
 
-def update_yaml_models(yaml_data, provider_name, models):
-    """Update the models list for a specific provider in the YAML data."""
+def update_yaml_models(yaml_data, provider_name, models, *, endpoint_factory=None, user_provided=False):
+    """Refresh a provider, or insert its declared preset if it is missing."""
     if not yaml_data or 'endpoints' not in yaml_data:
         return False
 
@@ -289,12 +289,20 @@ def update_yaml_models(yaml_data, provider_name, models):
         logger.error("No valid models found for %s", provider_name)
         return False
 
-    for endpoint in yaml_data['endpoints'].get('custom', []):
+    endpoints = yaml_data['endpoints'].get('custom')
+    if not isinstance(endpoints, list):
+        return False
+    for endpoint in endpoints:
         if endpoint.get('name') == provider_name:
             endpoint['models']['default'] = models
             endpoint['models']['fetch'] = False
             logger.info("Updated %d models for %s", len(models), provider_name)
             return True
+    if endpoint_factory is not None:
+        position = next((index for index, item in enumerate(endpoints)
+                         if item['name'].casefold() > provider_name.casefold()), len(endpoints))
+        endpoints.insert(position, endpoint_factory(models, user_provided=user_provided))
+        return True
     return False
 
 def create_backup(yaml_path):
@@ -405,7 +413,11 @@ def main(dry_run=False):
                     stats.add_stale_provider(provider_name, old_count, new_count)
                     continue
 
-                if update_yaml_models(yaml_data, provider_name, models):
+                if update_yaml_models(
+                    yaml_data, provider_name, models,
+                    endpoint_factory=getattr(registry.get(provider_name), 'build_endpoint', None),
+                    user_provided=yaml_file.startswith('librechat-up-'),
+                ):
                     updates_made = True
                     if provider_name not in seen_providers:
                         stats.add_provider_result(provider_name, old_count, new_count)
