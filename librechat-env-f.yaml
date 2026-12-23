@@ -1880,14 +1880,12 @@ endpoints:
           - Sao10K/L3.3-70B-Euryale-v2.3
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v4.1-flash
-          - TEE/deepseek-v4.1-flash-1214
-          - TEE/deepseek-v4.1-flash-1214-uncensored
-          - TEE/deepseek-v4.1-flash-1214:thinking
-          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
           - TEE/gemma4-31b:thinking
+          - TEE/glm-5.2
+          - TEE/glm-5.2:thinking
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
@@ -1896,10 +1894,8 @@ endpoints:
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
-          - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
-          - TEE/qwen3.8-27b-uncensored-fp8
           - TEE/qwen4-35b-a3b-uncensored
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -1913,7 +1909,6 @@ endpoints:
           - aion-labs/aion-3.5-mini
           - aion-labs/aion-rp-llama-3.1-8b
           - aisingapore/gemma-sea-lion-v4-27b-it
-          - aisingapore/qwen-sea-lion-v4-32b-it
           - aleph-alpha/kolibri-1
           - alibaba/qwen-audio-3.1-understanding
           - alibaba/qwen-flash
@@ -1944,6 +1939,7 @@ endpoints:
           - anthropic/claude-opus-4.8:thinking
           - anthropic/claude-opus-5
           - anthropic/claude-opus-5.5
+          - anthropic/claude-opus-5.6
           - anthropic/claude-opus-latest
           - anthropic/claude-sonnet-4.5
           - anthropic/claude-sonnet-4.5:thinking
@@ -1952,8 +1948,11 @@ endpoints:
           - anthropic/claude-sonnet-5
           - anthropic/claude-sonnet-5.5
           - anthropic/claude-sonnet-5.5:thinking
+          - anthropic/claude-sonnet-5.6
           - anthropic/claude-sonnet-5:thinking
           - anthropic/claude-sonnet-latest
+          - arnict/deepseek-v4.1-flash-1214-uncensored
+          - arnict/deepseek-v4.1-flash-1214-uncensored:thinking
           - astorias/kimi-k3.1-pro-uncensored
           - auto-model
           - auto-model-basic
@@ -1970,6 +1969,8 @@ endpoints:
           - claw-medium
           - cohere/command-r-plus-08-2024
           - command-a-reasoning-08-2025
+          - coralbricks/deepseek-v4.1-flash-abliterated
+          - creekside/qwen4-35b-a3b-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored:thinking
           - dealignai/qwen4-35b-a3b-abliterated
@@ -2554,9 +2555,9 @@ endpoints:
           - nvidia/nemotron-3-ultra-550b-a55b:free
           - nvidia/nemotron-3.5-lightning:free
           - nvidia/nemotron-3.5-super-vl:free
+          - particle-ai/particle-1:free
           - prime-intellect/intellect-4:free
           - recursive/flint-v1.1:free
-          - scaledown/toolcall-fast:free
           - scaledown/toolcall:free
           - z-ai/glm-5.3:free
           - ~recursive/flint-latest:free
@@ -2604,6 +2605,7 @@ endpoints:
           - anthropic/claude-opus-5.5
           - anthropic/claude-opus-5.5:batch
           - anthropic/claude-opus-5.6
+          - anthropic/claude-opus-5.6:batch
           - anthropic/claude-opus-5:batch
           - anthropic/claude-sonnet-4.5
           - anthropic/claude-sonnet-4.6
@@ -2612,6 +2614,7 @@ endpoints:
           - anthropic/claude-sonnet-5.5
           - anthropic/claude-sonnet-5.5:batch
           - anthropic/claude-sonnet-5.6
+          - anthropic/claude-sonnet-5.6:batch
           - anthropic/claude-sonnet-5:batch
           - '---BYTEDANCE-SEED---'
           - bytedance-seed/seed-2-1-turbo
@@ -2700,7 +2703,6 @@ endpoints:
           - google/lyria-3-pro-preview
           - google/lyria-4
           - '---INCLUSIONAI---'
-          - inclusionai/ling-3.0-flash
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
           - inclusionai/ling-3.2-flash
@@ -2768,7 +2770,6 @@ endpoints:
           - morph/morph-v3-large
           - morph/morph-v3-large:batch
           - '---NVIDIA---'
-          - nvidia/nemotron-3-nano-30b-a3b
           - nvidia/nemotron-3-super-120b-a12b
           - nvidia/nemotron-3-ultra-550b-a55b
           - nvidia/nemotron-3.5-lightning
@@ -3043,7 +3044,6 @@ endpoints:
           - microsoft/phi-4
           - motif-technologies/motif-3
           - nex-agi/nex-ic
-          - nousresearch/hermes-4-405b
           - particle-ai/particle-1
           - perceptron/perceptron-mk1
           - perceptron/perceptron-mk1.5
