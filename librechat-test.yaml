@@ -1635,7 +1635,6 @@ endpoints:
           - aion-labs/aion-3.5-mini
           - aion-labs/aion-rp-llama-3.1-8b
           - aisingapore/gemma-sea-lion-v4-27b-it
-          - aisingapore/qwen-sea-lion-v4-32b-it
           - aleph-alpha/kolibri-1
           - alibaba/qwen-audio-3.1-understanding
           - alibaba/qwen-flash
@@ -1671,6 +1670,7 @@ endpoints:
           - anthropic/claude-opus-4:thinking:8192
           - anthropic/claude-opus-5
           - anthropic/claude-opus-5.5
+          - anthropic/claude-opus-5.6
           - anthropic/claude-opus-latest
           - anthropic/claude-sonnet-4.5
           - anthropic/claude-sonnet-4.5:thinking
@@ -1679,8 +1679,11 @@ endpoints:
           - anthropic/claude-sonnet-5
           - anthropic/claude-sonnet-5.5
           - anthropic/claude-sonnet-5.5:thinking
+          - anthropic/claude-sonnet-5.6
           - anthropic/claude-sonnet-5:thinking
           - anthropic/claude-sonnet-latest
+          - arnict/deepseek-v4.1-flash-1214-uncensored
+          - arnict/deepseek-v4.1-flash-1214-uncensored:thinking
           - astorias/kimi-k3.1-pro-uncensored
           - baidu/ernie-5.5-flash-preview
           - baidu/ernie-light-dt-1.0-intl
@@ -1699,6 +1702,8 @@ endpoints:
           - cloudflare/clef-omni
           - cohere/command-r-plus-08-2024
           - command-a-reasoning-08-2025
+          - coralbricks/deepseek-v4.1-flash-abliterated
+          - creekside/qwen4-35b-a3b-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored:thinking
           - dealignai/qwen4-35b-a3b-abliterated
@@ -2258,9 +2263,9 @@ endpoints:
           - nvidia/nemotron-3-ultra-550b-a55b:free
           - nvidia/nemotron-3.5-lightning:free
           - nvidia/nemotron-3.5-super-vl:free
+          - particle-ai/particle-1:free
           - prime-intellect/intellect-4:free
           - recursive/flint-v1.1:free
-          - scaledown/toolcall-fast:free
           - scaledown/toolcall:free
           - z-ai/glm-5.3:free
           - ~recursive/flint-latest:free
@@ -2308,6 +2313,7 @@ endpoints:
           - anthropic/claude-opus-5.5
           - anthropic/claude-opus-5.5:batch
           - anthropic/claude-opus-5.6
+          - anthropic/claude-opus-5.6:batch
           - anthropic/claude-opus-5:batch
           - anthropic/claude-sonnet-4.5
           - anthropic/claude-sonnet-4.6
@@ -2316,6 +2322,7 @@ endpoints:
           - anthropic/claude-sonnet-5.5
           - anthropic/claude-sonnet-5.5:batch
           - anthropic/claude-sonnet-5.6
+          - anthropic/claude-sonnet-5.6:batch
           - anthropic/claude-sonnet-5:batch
           - '---BYTEDANCE-SEED---'
           - bytedance-seed/seed-2-1-turbo
@@ -2390,6 +2397,7 @@ endpoints:
           - google/gemini-nano-banana-2.1
           - google/gemini-nano-banana-2.1:batch
           - google/gemini-nano-banana-3
+          - google/gemini-nano-banana-3:batch
           - google/gemini-omni-1.1-flash
           - google/gemini-omni-1.2-flash
           - google/gemma-2-27b-it
@@ -2404,7 +2412,6 @@ endpoints:
           - google/lyria-3-pro-preview
           - google/lyria-4
           - '---INCLUSIONAI---'
-          - inclusionai/ling-3.0-flash
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
           - inclusionai/ling-3.2-flash
@@ -2472,7 +2479,6 @@ endpoints:
           - morph/morph-v3-large
           - morph/morph-v3-large:batch
           - '---NVIDIA---'
-          - nvidia/nemotron-3-nano-30b-a3b
           - nvidia/nemotron-3-super-120b-a12b
           - nvidia/nemotron-3-ultra-550b-a55b
           - nvidia/nemotron-3.5-lightning
@@ -2747,7 +2753,6 @@ endpoints:
           - microsoft/phi-4
           - motif-technologies/motif-3
           - nex-agi/nex-ic
-          - nousresearch/hermes-4-405b
           - particle-ai/particle-1
           - perceptron/perceptron-mk1
           - perceptron/perceptron-mk1.5
@@ -2790,9 +2795,18 @@ endpoints:
       models:
         default:
           - anthropic/claude-fable-5-2
+          - anthropic/claude-haiku-4-5
           - anthropic/claude-haiku-5-5
+          - anthropic/claude-opus-4-5
+          - anthropic/claude-opus-4-6
+          - anthropic/claude-opus-4-7
+          - anthropic/claude-opus-4-8
+          - anthropic/claude-opus-5
           - anthropic/claude-opus-5-5
           - anthropic/claude-opus-5-6
+          - anthropic/claude-sonnet-4-5
+          - anthropic/claude-sonnet-4-6
+          - anthropic/claude-sonnet-5
           - anthropic/claude-sonnet-5-5
           - anthropic/claude-sonnet-5-6
         fetch: false # fetching list of models is not supported
