@@ -2115,9 +2115,7 @@ endpoints:
           - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
-          - thedrummer/artemis-31b-v1.2
-          - thinkingmachines/Inkling-Small
-          - thinkingmachines/Inkling-Small:thinking
+          - tencent/hy4.1-flash
           - thinkingmachines/inkling
           - thinkingmachines/inkling-2-mini
           - thinkingmachines/inkling-2-small
@@ -2126,6 +2124,7 @@ endpoints:
           - typesafe/jev-1.14
           - typesafe/jev-1.16
           - typesafe/jev-latest
+          - uncensoredlabs/mistral-5-nano-abliterated
           - universal-summarizer
           - unsloth/gemma-3-12b-it
           - unsloth/gemma-3-27b-it
@@ -2190,6 +2189,7 @@ endpoints:
           - z-ai/glm-5.3-uncensored
           - z-ai/glm-5.3:thinking
           - z-ai/glm-5.4
+          - z-ai/glm-5.4-abliterated
           - z-ai/glm-5.4:thinking
           - z-ai/glm-5:thinking
           - z-ai/glm-5v-turbo
@@ -2666,7 +2666,6 @@ endpoints:
           - thinkingmachines/inkling-2-mini:tee
           - thinkingmachines/inkling-2-small
           - thinkingmachines/inkling-2-small:tee
-          - thinkingmachines/inkling-small
           - thinkingmachines/inkling-small:batch
           - '---UPSTAGE---'
           - upstage/solar-mini-4-5
