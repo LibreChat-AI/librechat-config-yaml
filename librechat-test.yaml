@@ -1559,9 +1559,11 @@ endpoints:
           - accounts/fireworks/models/deepseek-v4p1-flash
           - accounts/fireworks/models/deepseek-v4p1-flash-1017
           - accounts/fireworks/models/deepseek-v4p1-flash-1214
+          - accounts/fireworks/models/drex
           - accounts/fireworks/models/ember-1
           - accounts/fireworks/models/glm-5p3
           - accounts/fireworks/models/glm-5p3-flash
+          - accounts/fireworks/models/glm-5p4
           - accounts/fireworks/models/gpt-oss-120b
           - accounts/fireworks/models/hy4-flash
           - accounts/fireworks/models/inkling
@@ -1956,7 +1958,6 @@ endpoints:
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
           - TEE/inkling-2-small
-          - TEE/kimi-k3
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
@@ -2428,12 +2429,11 @@ endpoints:
           - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
-          - thinkingmachines/Inkling-Small
-          - thinkingmachines/Inkling-Small:thinking
           - thinkingmachines/inkling
           - thinkingmachines/inkling-2-mini
           - thinkingmachines/inkling-2-small
           - thinkingmachines/inkling:thinking
+          - uncensoredlabs/mistral-5-nano-abliterated
           - universal-summarizer
           - unsloth/gemma-3-12b-it
           - unsloth/gemma-3-27b-it
@@ -2494,6 +2494,7 @@ endpoints:
           - z-ai/glm-5.3-uncensored
           - z-ai/glm-5.3:thinking
           - z-ai/glm-5.4
+          - z-ai/glm-5.4-abliterated
           - z-ai/glm-5.4:thinking
           - z-ai/glm-5:thinking
           - z-ai/glm-5v-turbo
@@ -3009,6 +3010,7 @@ endpoints:
           - tencent/hy-mt2-7b
           - tencent/hy4
           - tencent/hy4-flash
+          - tencent/hy4.1-flash
           - '---THEDRUMMER---'
           - thedrummer/cydonia-24b-v4.1
           - thedrummer/skyfall-36b-v2
@@ -3019,7 +3021,6 @@ endpoints:
           - thinkingmachines/inkling-2-mini:tee
           - thinkingmachines/inkling-2-small
           - thinkingmachines/inkling-2-small:tee
-          - thinkingmachines/inkling-small
           - thinkingmachines/inkling-small:batch
           - '---UPSTAGE---'
           - upstage/solar-mini-4-5
