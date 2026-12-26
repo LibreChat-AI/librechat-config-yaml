@@ -1627,6 +1627,7 @@ endpoints:
           - aion-labs/aion-rp-llama-3.1-8b
           - aisingapore/gemma-sea-lion-v4-27b-it
           - aleph-alpha/kolibri-1
+          - alibaba/decision-model
           - alibaba/qwen-audio-3.1-understanding
           - alibaba/qwen-flash
           - amazon/ergo-1.0
@@ -1824,6 +1825,7 @@ endpoints:
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
           - inclusionai/ling-3.2-flash
+          - inclusionai/ling-3.3-flash
           - inclusionai/lingsante-3.1-air-vl
           - inference-net/schematron-v2-small
           - inference-net/schematron-v2-turbo
@@ -1837,9 +1839,11 @@ endpoints:
           - liquid/lfm-2.5-24b-a2b
           - longcat-2.0
           - longcat-2.0:thinking
+          - lyber/cyberseek-1214
           - lyber/deepseek-v4.1-flash-1214-abliterated
           - lyber/deepseek-v4.1-flash-1214-abliterated:thinking
           - lyber/ergo-abliterated
+          - lyber/hy4.1-flash-abliterated
           - lyber/kimi-k3.1-pro-abliterated
           - meganova-ai/manta-flash-1.0
           - meganova-ai/manta-mini-1.0
@@ -1903,7 +1907,9 @@ endpoints:
           - moonshotai/kimi-k3
           - moonshotai/kimi-k3.1-pro
           - moonshotai/kimi-k3.1-pro-highspeed
+          - moonshotai/kimi-k3.2-flash
           - moonshotai/kimi-latest
+          - nace-ai/drex
           - nace-ai/drex-max-finance
           - nex-agi/deepseek-v3.1-nex-n1
           - nodecode/cyber-v1
@@ -2463,6 +2469,7 @@ endpoints:
           - moonshotai/kimi-k3.1-pro
           - moonshotai/kimi-k3.1-pro:batch
           - moonshotai/kimi-k3.1-pro:tee
+          - moonshotai/kimi-k3.2-flash
           - moonshotai/kimi-k3:batch
           - moonshotai/kimi-k3:tee
           - '---MORPH---'
@@ -2647,6 +2654,7 @@ endpoints:
           - tencent/hy4
           - tencent/hy4-flash
           - tencent/hy4.1-flash
+          - tencent/hy4.1-flash:tee
           - '---THEDRUMMER---'
           - thedrummer/cydonia-24b-v4.1
           - thedrummer/skyfall-36b-v2
