@@ -1545,6 +1545,7 @@ endpoints:
           - accounts/fireworks/models/glm-5p4
           - accounts/fireworks/models/gpt-oss-120b
           - accounts/fireworks/models/hy4-flash
+          - accounts/fireworks/models/hy4p1-flash
           - accounts/fireworks/models/inkling
           - accounts/fireworks/models/inkling-2-mini
           - accounts/fireworks/models/kimi-k3
@@ -1880,16 +1881,10 @@ endpoints:
           - Sao10K/L3.3-70B-Euryale-v2.3
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v4.1-flash
-          - TEE/deepseek-v4.1-flash-1214
-          - TEE/deepseek-v4.1-flash-1214-uncensored
-          - TEE/deepseek-v4.1-flash-1214:thinking
-          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
           - TEE/gemma4-31b:thinking
-          - TEE/glm-5.2
-          - TEE/glm-5.2:thinking
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
@@ -1898,10 +1893,8 @@ endpoints:
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
-          - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
-          - TEE/qwen3.8-27b-uncensored-fp8
           - TEE/qwen4-35b-a3b-uncensored
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -2099,6 +2092,7 @@ endpoints:
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
           - inclusionai/ling-3.2-flash
+          - inclusionai/ling-3.3-flash
           - inclusionai/lingsante-3.1-air-vl
           - inference-net/schematron-v2-small
           - inference-net/schematron-v2-turbo
@@ -2108,9 +2102,11 @@ endpoints:
           - liquid/lfm-2.5-24b-a2b
           - longcat-2.0
           - longcat-2.0:thinking
+          - lyber/cyberseek-1214
           - lyber/deepseek-v4.1-flash-1214-abliterated
           - lyber/deepseek-v4.1-flash-1214-abliterated:thinking
           - lyber/ergo-abliterated
+          - lyber/hy4.1-flash-abliterated
           - lyber/kimi-k3.1-pro-abliterated
           - meganova-ai/manta-flash-1.0
           - meganova-ai/manta-mini-1.0
@@ -2173,6 +2169,7 @@ endpoints:
           - moonshotai/kimi-k3
           - moonshotai/kimi-k3.1-pro
           - moonshotai/kimi-k3.1-pro-highspeed
+          - moonshotai/kimi-k3.2-flash
           - moonshotai/kimi-latest
           - nano-gpt-help
           - nanogpt/coding-router
@@ -2366,6 +2363,7 @@ endpoints:
           - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
+          - tencent/hy4.1-flash
           - thinkingmachines/inkling
           - thinkingmachines/inkling-2-mini
           - thinkingmachines/inkling-2-small
@@ -2764,6 +2762,7 @@ endpoints:
           - moonshotai/kimi-k3.1-pro
           - moonshotai/kimi-k3.1-pro:batch
           - moonshotai/kimi-k3.1-pro:tee
+          - moonshotai/kimi-k3.2-flash
           - moonshotai/kimi-k3:batch
           - moonshotai/kimi-k3:tee
           - '---MORPH---'
