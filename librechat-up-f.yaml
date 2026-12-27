@@ -1541,11 +1541,15 @@ endpoints:
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
+          - TEE/hy4.1-flash
           - TEE/inkling-2-small
           - TEE/kimi-k3
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
+          - TEE/mistral-nemo-instruct-2407
+          - TEE/qwen3-coder-next
+          - TEE/qwen3-vl-30b-a3b-instruct
           - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
@@ -1804,6 +1808,8 @@ endpoints:
           - meta/muse-spark-open
           - meta/muse-wonder
           - microsoft/wizardlm-2-8x22b
+          - mindlab/macaron-v1.1-venti-max
+          - mindlab/macaron-v1.1-venti-ultra
           - minimax/minimax-latest
           - minimax/minimax-m2-her
           - minimax/minimax-m2.1
@@ -1863,6 +1869,7 @@ endpoints:
           - nvidia/nemotron-3.5-lightning
           - nvidia/nemotron-3.5-lightning:thinking
           - nvidia/nemotron-3.5-super-vl
+          - obliteratus/glm-5.4-obliterated
           - obliteratus/kimi-k3.1-pro-obliterated
           - openai/gpt-4.1
           - openai/gpt-4.1-mini
@@ -2060,6 +2067,7 @@ endpoints:
           - typesafe/jev-1.16
           - typesafe/jev-latest
           - uncensoredlabs/mistral-5-nano-abliterated
+          - uncensoredlabs/muse-glimmer-1.5-abliterated
           - universal-summarizer
           - unsloth/gemma-3-12b-it
           - unsloth/gemma-3-27b-it
@@ -2125,6 +2133,7 @@ endpoints:
           - z-ai/glm-5.3:thinking
           - z-ai/glm-5.4
           - z-ai/glm-5.4-abliterated
+          - z-ai/glm-5.4-uncensored:free
           - z-ai/glm-5.4:thinking
           - z-ai/glm-5:thinking
           - z-ai/glm-5v-turbo
@@ -2277,6 +2286,7 @@ endpoints:
           - deepseek/deepseek-v3.1-terminus
           - deepseek/deepseek-v3.2
           - deepseek/deepseek-v3.2-exp
+          - deepseek/deepseek-v3.2:tee
           - deepseek/deepseek-v4-flash
           - deepseek/deepseek-v4-flash-0731
           - deepseek/deepseek-v4-flash-0731:batch
@@ -2392,6 +2402,7 @@ endpoints:
           - mistralai/mistral-medium-3-5
           - mistralai/mistral-medium-3-5:batch
           - mistralai/mistral-nemo
+          - mistralai/mistral-nemo:tee
           - mistralai/mistral-small-24b-instruct-2501
           - mistralai/mistral-small-2603
           - mistralai/mistral-small-2603:batch
@@ -2409,7 +2420,6 @@ endpoints:
           - moonshotai/kimi-k3.1-pro:tee
           - moonshotai/kimi-k3.2-flash
           - moonshotai/kimi-k3:batch
-          - moonshotai/kimi-k3:tee
           - '---MORPH---'
           - morph/morph-v3-fast
           - morph/morph-v3-large
@@ -2511,6 +2521,7 @@ endpoints:
           - openai/gpt-chat-latest
           - openai/gpt-oss-120b
           - openai/gpt-oss-120b:batch
+          - openai/gpt-oss-120b:tee
           - openai/gpt-oss-20b
           - openai/gpt-oss-20b:batch
           - openai/gpt-oss-safeguard-20b
@@ -2536,14 +2547,17 @@ endpoints:
           - qwen/qwen3-235b-a22b-2507
           - qwen/qwen3-30b-a3b
           - qwen/qwen3-30b-a3b-instruct-2507
+          - qwen/qwen3-30b-a3b-instruct-2507:tee
           - qwen/qwen3-32b
           - qwen/qwen3-coder
           - qwen/qwen3-coder-30b-a3b-instruct
           - qwen/qwen3-coder-flash
           - qwen/qwen3-coder-next
+          - qwen/qwen3-coder-next:tee
           - qwen/qwen3-next-80b-a3b-instruct
           - qwen/qwen3-vl-235b-a22b-instruct
           - qwen/qwen3-vl-30b-a3b-instruct
+          - qwen/qwen3-vl-30b-a3b-instruct:tee
           - qwen/qwen3-vl-8b-instruct
           - qwen/qwen3.5-122b-a10b
           - qwen/qwen3.5-27b
@@ -2662,7 +2676,6 @@ endpoints:
           - ~google/gemini-pro-latest
           - '---~MOONSHOTAI---'
           - ~moonshotai/kimi-latest
-          - ~moonshotai/kimi-latest:tee
           - ~moonshotai/kimi-pro-latest
           - ~moonshotai/kimi-pro-latest:tee
           - '---~OPENAI---'
