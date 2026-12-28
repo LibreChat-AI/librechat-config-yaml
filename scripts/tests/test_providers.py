@@ -159,11 +159,15 @@ class TestGreenPTFetcher:
         mock_resp = MagicMock()
         mock_resp.json.return_value = {
             "data": [
-                {"id": "glm-5.2"},
-                {"id": "kimi-k2.7-code"},
+                {"id": "deepseek-v4.1-flash-1214"},
+                {"id": "glm-5.4"},
                 {"id": "green-embedding"},
                 {"id": "green-rerank"},
                 {"id": "green-s-pro"},
+                {"id": "metis"},
+                {"id": "glm-5.2-honey"},
+                {"id": "kimi-k3"},
+                {"id": "deepseek-v4.1-flash"},
             ]
         }
 
@@ -172,13 +176,17 @@ class TestGreenPTFetcher:
             result = self._make().run()
 
         assert result.status == FetchStatus.SUCCESS
-        assert result.models == ["glm-5.2", "kimi-k2.7-code"]
+        assert result.models == ["deepseek-v4.1-flash-1214", "glm-5.4"]
+
+    def test_greenpt_keeps_only_available_models(self):
+        models = ["gemma4", "deepseek-v4.1-flash-1214"]
+        assert self._make().post_process(models) == ["deepseek-v4.1-flash-1214", "gemma4"]
 
     def test_greenpt_post_process_features_flagships(self):
-        models = ["other-model", "kimi-k2.7-code", "glm-5.2", "other-model"]
+        models = ["other-model", "glm-5.4", "deepseek-v4.1-flash-1214", "other-model"]
         assert self._make().post_process(models) == [
-            "glm-5.2",
-            "kimi-k2.7-code",
+            "deepseek-v4.1-flash-1214",
+            "glm-5.4",
             "other-model",
         ]
 

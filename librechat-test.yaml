@@ -1557,13 +1557,13 @@ endpoints:
       baseURL: "https://api.greenpt.ai/v1"
       models:
         default:
-          - glm-5.2
-          - kimi-k2.7-code
+          - deepseek-v4.1-flash-1214
+          - glm-5.4
         fetch: false
       titleConvo: true
-      titleModel: "glm-5.2"
+      titleModel: "deepseek-v4.1-flash-1214"
       summarize: false
-      summaryModel: "glm-5.2"
+      summaryModel: "deepseek-v4.1-flash-1214"
       modelDisplayLabel: "GreenPT"
 
     # groq

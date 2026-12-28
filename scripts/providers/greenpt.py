@@ -12,7 +12,7 @@ from .base import BaseFetcher, FetchResult, FetchStatus
 from .response_models import OpenAIModelListResponse
 
 
-NON_CHAT_MODELS = {
+EXCLUDED_MODELS = {
     "bge-multilingual-gemma2",
     "green-embedding",
     "green-l",
@@ -22,8 +22,16 @@ NON_CHAT_MODELS = {
     "green-rerank",
     "green-s",
     "green-s-pro",
+    "metis",
+    # Retiring chat IDs can still appear in /models until 4 January 2027.
+    "deepseek-v4-flash-0731",
+    "deepseek-v4.1-flash",
+    "glm-5.2",
+    "kimi-k2.6",
+    "kimi-k2.7-code",
+    "kimi-k3",
 }
-FEATURED_MODELS = ("glm-5.2", "kimi-k2.7-code")
+FEATURED_MODELS = ("deepseek-v4.1-flash-1214", "glm-5.4")
 
 
 class GreenPTFetcher(BaseFetcher):
@@ -66,7 +74,8 @@ class GreenPTFetcher(BaseFetcher):
             models = [
                 entry.id
                 for entry in validated.data
-                if entry.id not in NON_CHAT_MODELS
+                if entry.id not in EXCLUDED_MODELS
+                and not entry.id.startswith("glm-5.2-")
                 and "embedding" not in entry.id.lower()
                 and "rerank" not in entry.id.lower()
             ]
