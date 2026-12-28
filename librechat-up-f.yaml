@@ -1548,6 +1548,7 @@ endpoints:
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
           - TEE/mistral-nemo-instruct-2407
+          - TEE/qwen3-30b-a3b-instruct-2507
           - TEE/qwen3-coder-next
           - TEE/qwen3-vl-30b-a3b-instruct
           - TEE/qwen3.6-27b
@@ -1679,7 +1680,7 @@ endpoints:
           - deepseek/deepseek-v4.1-flash-1214-uncensored
           - deepseek/deepseek-v4.1-flash-1214-uncensored:thinking
           - deepseek/deepseek-v4.1-flash-1214:thinking
-          - deepseek/deepseek-v4.1-flash-abliterated
+          - deepseek/deepseek-v4.1-flash-abliterated-fast
           - deepseek/deepseek-v4.1-flash-uncensored
           - deepseek/deepseek-v4.1-flash-uncensored:thinking
           - deepseek/deepseek-v4.1-flash:thinking
@@ -2042,7 +2043,6 @@ endpoints:
           - routerhub/qwen4-abliterated
           - routerhub/qwen4-uncensored-roleplay
           - sarvam-105b
-          - scaledown/toolcall
           - shisa-ai/shisa-v2-llama3.3-70b
           - shisa-ai/shisa-v2.1-llama3.3-70b
           - sicariussicariistuff/assistant-pepe-32b
@@ -2365,6 +2365,7 @@ endpoints:
           - meta/muse-ember
           - meta/muse-ember-1.1
           - meta/muse-glimmer-1.5
+          - meta/muse-glimmer-1.5:tee
           - meta/muse-glimmer-30b
           - meta/muse-glimmer-30b:batch
           - meta/muse-spark-1.1
