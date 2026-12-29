@@ -1548,6 +1548,7 @@ endpoints:
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
           - TEE/mistral-nemo-instruct-2407
+          - TEE/muse-glimmer-1.5
           - TEE/qwen3-30b-a3b-instruct-2507
           - TEE/qwen3-coder-next
           - TEE/qwen3-vl-30b-a3b-instruct
@@ -2083,7 +2084,6 @@ endpoints:
           - vllm-sr/decision-medium
           - vllm-sr/decision-small
           - x-ai/grok-4.20
-          - x-ai/grok-4.20-multi-agent
           - x-ai/grok-4.3
           - x-ai/grok-4.5
           - x-ai/grok-4.6
@@ -2133,7 +2133,7 @@ endpoints:
           - z-ai/glm-5.3:thinking
           - z-ai/glm-5.4
           - z-ai/glm-5.4-abliterated
-          - z-ai/glm-5.4-uncensored:free
+          - z-ai/glm-5.4-uncensored
           - z-ai/glm-5.4:thinking
           - z-ai/glm-5:thinking
           - z-ai/glm-5v-turbo
@@ -2244,7 +2244,6 @@ endpoints:
           - anthropic/claude-mythos-5.1
           - anthropic/claude-mythos-5.2
           - anthropic/claude-opus-4.1
-          - anthropic/claude-opus-4.1:batch
           - anthropic/claude-opus-4.5
           - anthropic/claude-opus-4.5:batch
           - anthropic/claude-opus-4.6
@@ -2304,17 +2303,13 @@ endpoints:
           - '---GOOGLE---'
           - google/gemini-2.5-flash-image
           - google/gemini-2.5-flash-lite
-          - google/gemini-2.5-pro-preview
           - google/gemini-3-flash-preview
           - google/gemini-3-flash-preview:batch
           - google/gemini-3-pro-image
-          - google/gemini-3-pro-image-preview
           - google/gemini-3.1-flash-image
-          - google/gemini-3.1-flash-image-preview
           - google/gemini-3.1-flash-lite
           - google/gemini-3.1-flash-lite-image
           - google/gemini-3.1-flash-lite-image:batch
-          - google/gemini-3.1-flash-lite-preview
           - google/gemini-3.1-flash-lite:batch
           - google/gemini-3.1-pro-preview
           - google/gemini-3.1-pro-preview-customtools
