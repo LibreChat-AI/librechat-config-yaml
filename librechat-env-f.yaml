@@ -1584,11 +1584,13 @@ endpoints:
           - accounts/fireworks/routers/glm-5p3-flex-spot
           - accounts/fireworks/routers/glm-5p3-spot
           - accounts/fireworks/routers/glm-5p3-us-spot
+          - accounts/fireworks/routers/glm-5p4-spot
           - accounts/fireworks/routers/hy4-flash-spot
           - accounts/fireworks/routers/inkling-2-mini-spot
           - accounts/fireworks/routers/kimi-k3-fast
           - accounts/fireworks/routers/kimi-k3-spot
           - accounts/fireworks/routers/kimi-k3-us-spot
+          - accounts/fireworks/routers/minimax-m3p1-flash-spot
           - accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot
           - accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot
           - accounts/fireworks/routers/spot-deepseek-v4-flash
@@ -1900,6 +1902,7 @@ endpoints:
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
+          - TEE/muse-glimmer-1.5
           - TEE/qwen3-30b-a3b-instruct-2507
           - TEE/qwen3-coder-next
           - TEE/qwen3-vl-30b-a3b-instruct
@@ -2022,6 +2025,7 @@ endpoints:
           - deepseek/deepseek-v4.1-flash-1214-uncensored
           - deepseek/deepseek-v4.1-flash-1214-uncensored:thinking
           - deepseek/deepseek-v4.1-flash-1214:thinking
+          - deepseek/deepseek-v4.1-flash-abliterated-fast
           - deepseek/deepseek-v4.1-flash-uncensored
           - deepseek/deepseek-v4.1-flash-uncensored:thinking
           - deepseek/deepseek-v4.1-flash:thinking
@@ -2395,7 +2399,6 @@ endpoints:
           - upstage/solar-pro4:thinking
           - venice-uncensored
           - x-ai/grok-4.20
-          - x-ai/grok-4.20-multi-agent
           - x-ai/grok-4.3
           - x-ai/grok-4.5
           - x-ai/grok-4.6
@@ -2444,7 +2447,7 @@ endpoints:
           - z-ai/glm-5.3:thinking
           - z-ai/glm-5.4
           - z-ai/glm-5.4-abliterated
-          - z-ai/glm-5.4-uncensored:free
+          - z-ai/glm-5.4-uncensored
           - z-ai/glm-5.4:thinking
           - z-ai/glm-5:thinking
           - z-ai/glm-5v-turbo
@@ -2605,7 +2608,6 @@ endpoints:
           - anthropic/claude-mythos-5.1
           - anthropic/claude-mythos-5.2
           - anthropic/claude-opus-4.1
-          - anthropic/claude-opus-4.1:batch
           - anthropic/claude-opus-4.5
           - anthropic/claude-opus-4.5:batch
           - anthropic/claude-opus-4.6
@@ -2665,17 +2667,13 @@ endpoints:
           - '---GOOGLE---'
           - google/gemini-2.5-flash-image
           - google/gemini-2.5-flash-lite
-          - google/gemini-2.5-pro-preview
           - google/gemini-3-flash-preview
           - google/gemini-3-flash-preview:batch
           - google/gemini-3-pro-image
-          - google/gemini-3-pro-image-preview
           - google/gemini-3.1-flash-image
-          - google/gemini-3.1-flash-image-preview
           - google/gemini-3.1-flash-lite
           - google/gemini-3.1-flash-lite-image
           - google/gemini-3.1-flash-lite-image:batch
-          - google/gemini-3.1-flash-lite-preview
           - google/gemini-3.1-flash-lite:batch
           - google/gemini-3.1-pro-preview
           - google/gemini-3.1-pro-preview-customtools
