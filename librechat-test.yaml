@@ -1696,6 +1696,7 @@ endpoints:
           - baidu/ernie-light-dt-1.0-intl
           - baselabs/bison-1
           - baselabs/groundhog-1
+          - bsc-lt/alia-40b-instruct
           - bytedance-seed/seed-2-1-turbo
           - bytedance-seed/seed-2.0-code
           - bytedance-seed/seed-2.0-lite
@@ -1708,7 +1709,6 @@ endpoints:
           - cloudflare/clef-flash
           - cloudflare/clef-omni
           - cohere/command-r-plus-08-2024
-          - command-a-reasoning-08-2025
           - coralbricks/deepseek-v4.1-flash-abliterated
           - creekside/qwen4-35b-a3b-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored
@@ -1831,9 +1831,6 @@ endpoints:
           - huihui-ai/Qwen2.5-32B-Instruct-abliterated
           - hyperresearch/ousia-1
           - ibm-granite/granite-4.2-8b
-          - inception/mercury-2.5-preview
-          - inception/mercury-3
-          - inception/mercury-decide
           - inclusionai/ling-3.0-flash
           - inclusionai/ling-3.0-flash-vl
           - inclusionai/ling-3.0-flash:thinking
@@ -1852,6 +1849,8 @@ endpoints:
           - liquid/d1
           - liquid/lfm-2.5-2.6b
           - liquid/lfm-2.5-24b-a2b
+          - logitshq/deepseek-v4.1-flash-abliterated
+          - logitshq/kimi-k3.1-pro-abliterated
           - longcat-2.0
           - longcat-2.0:thinking
           - lyber/cyberseek-1214
@@ -1864,8 +1863,6 @@ endpoints:
           - meganova-ai/manta-mini-1.0
           - meganova-ai/manta-pro-1.0
           - meituan/longcat-2.5
-          - mercury-2
-          - mercury-coder-small
           - meta-llama/llama-3.1-8b-instruct
           - meta-llama/llama-3.2-3b-instruct
           - meta-llama/llama-3.3-70b-instruct
@@ -1999,6 +1996,7 @@ endpoints:
           - openai/o1
           - openuncensored/deepseek-v4.1-flash-1214-uncensored
           - openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking
+          - openuncensored/nemochonk-nano-95b-a7b-uncensored
           - orca/orcacyber-ergo-1.0
           - orca/orcacyber-flash-1.0
           - orca/orcacyber-flash-1.0:thinking
@@ -2114,6 +2112,7 @@ endpoints:
           - routerhub/glm-5.3-flash-uncensored-roleplay
           - routerhub/qwen4-abliterated
           - routerhub/qwen4-uncensored-roleplay
+          - salesforce-sovereign-intelligence/sov-omni-1-mini
           - sarvam-105b
           - shisa-ai/shisa-v2-llama3.3-70b
           - shisa-ai/shisa-v2.1-llama3.3-70b
