@@ -1883,33 +1883,20 @@ endpoints:
           - Sao10K/L3.3-70B-Euryale-v2.3
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v4.1-flash
-          - TEE/deepseek-v4.1-flash-1214
-          - TEE/deepseek-v4.1-flash-1214-uncensored
-          - TEE/deepseek-v4.1-flash-1214:thinking
-          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
           - TEE/gemma4-31b:thinking
-          - TEE/glm-5.2
-          - TEE/glm-5.2:thinking
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
-          - TEE/hy4.1-flash
           - TEE/inkling-2-small
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
-          - TEE/muse-glimmer-1.5
-          - TEE/qwen3-30b-a3b-instruct-2507
-          - TEE/qwen3-coder-next
-          - TEE/qwen3-vl-30b-a3b-instruct
-          - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
-          - TEE/qwen3.8-27b-uncensored-fp8
           - TEE/qwen4-35b-a3b-uncensored
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -1983,7 +1970,6 @@ endpoints:
           - claw-low
           - claw-medium
           - cohere/command-r-plus-08-2024
-          - command-a-reasoning-08-2025
           - coralbricks/deepseek-v4.1-flash-abliterated
           - creekside/qwen4-35b-a3b-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored
@@ -2099,8 +2085,6 @@ endpoints:
           - huihui-ai/Llama-3.3-70B-Instruct-abliterated
           - hyperresearch/ousia-1
           - ibm-granite/granite-4.2-8b
-          - inception/mercury-2.5-preview
-          - inception/mercury-3
           - inclusionai/ling-3.0-flash
           - inclusionai/ling-3.0-flash-vl
           - inclusionai/ling-3.0-flash:thinking
@@ -2115,6 +2099,8 @@ endpoints:
           - jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf
           - lightonai/LightOnOCR-2-1B
           - liquid/lfm-2.5-24b-a2b
+          - logitshq/deepseek-v4.1-flash-abliterated
+          - logitshq/kimi-k3.1-pro-abliterated
           - longcat-2.0
           - longcat-2.0:thinking
           - lyber/cyberseek-1214
@@ -2127,8 +2113,6 @@ endpoints:
           - meganova-ai/manta-mini-1.0
           - meganova-ai/manta-pro-1.0
           - meituan/longcat-2.5
-          - mercury-2
-          - mercury-coder-small
           - meta-llama/llama-3.1-8b-instruct
           - meta-llama/llama-3.2-3b-instruct
           - meta-llama/llama-3.3-70b-instruct
@@ -2260,6 +2244,7 @@ endpoints:
           - openai/o1
           - openuncensored/deepseek-v4.1-flash-1214-uncensored
           - openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking
+          - openuncensored/nemochonk-nano-95b-a7b-uncensored
           - orca/orcacyber-ergo-1.0
           - orca/orcacyber-flash-1.0
           - orca/orcacyber-flash-1.0:thinking
@@ -2369,6 +2354,7 @@ endpoints:
           - routerhub/glm-5.3-flash-uncensored-roleplay
           - routerhub/qwen4-abliterated
           - routerhub/qwen4-uncensored-roleplay
+          - salesforce-sovereign-intelligence/sov-omni-1-mini
           - sarvam-105b
           - shisa-ai/shisa-v2-llama3.3-70b
           - shisa-ai/shisa-v2.1-llama3.3-70b
