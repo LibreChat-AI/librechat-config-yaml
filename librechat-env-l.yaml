@@ -1325,7 +1325,6 @@ endpoints:
           - deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
           - deepseek-ai/DeepSeek-V3
           - deepseek-ai/DeepSeek-V3-0324
-          - google/gemma-2-2b-it
           - jialinyyzz/humanizer
           - mattshumer/Reflection-Llama-3.1-70B
           - meta-llama/Llama-2-70b-chat-hf
@@ -1540,7 +1539,6 @@ endpoints:
           - Sao10K/L3.3-70B-Euryale-v2.3
           - Steelskull/L3.3-MS-Evayale-70B
           - Steelskull/L3.3-Nevoria-R1-70b
-          - TEE/deepseek-v4.1-flash
           - TEE/deepseek-v4.1-flash-1214
           - TEE/deepseek-v4.1-flash-1214-uncensored
           - TEE/deepseek-v4.1-flash-1214:thinking
@@ -1554,6 +1552,7 @@ endpoints:
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
+          - TEE/glm-5.4
           - TEE/gpt-oss-120b
           - TEE/hy4.1-flash
           - TEE/inkling-2-small
@@ -1656,7 +1655,6 @@ endpoints:
           - creekside/qwen4-35b-a3b-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored:thinking
-          - dealignai/qwen4-35b-a3b-abliterated
           - deepcogito/cogito-v1-preview-qwen-32B
           - deepseek-ai/DeepSeek-R1-0528
           - deepseek-ai/DeepSeek-V3.1
@@ -1757,6 +1755,7 @@ endpoints:
           - google/gemma-4-26b-a4b-it:thinking
           - google/gemma-4-31b-it
           - google/gemma-4-31b-it:thinking
+          - hauhaucs/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive
           - heabsy/cyberheabsy
           - heabsy/deepseek-v4.1-flash-1214-uncensored
           - heabsy/qwen3.8-27b-uncensored-fast
@@ -1866,9 +1865,12 @@ endpoints:
           - moonshotai/kimi-k3.1-pro-highspeed
           - moonshotai/kimi-k3.2-flash
           - moonshotai/kimi-latest
+          - mrfakename/deepseek-v4.1-flash-1214-abliterated
+          - mrfakename/deepseek-v4.1-flash-1214-abliterated:thinking
           - nace-ai/drex
           - nace-ai/drex-max-finance
           - nex-agi/deepseek-v3.1-nex-n1
+          - nipux/blitz-1
           - nodecode/cyber-v1
           - nothingiisreal/L3.1-70B-Celeste-V0.1-BF16
           - nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
@@ -1937,8 +1939,14 @@ endpoints:
           - openai/gpt-sol-latest
           - openai/gpt-terra-latest
           - openai/o1
+          - openuncensored/deepseek-rsi
+          - openuncensored/deepseek-rsi:thinking
           - openuncensored/deepseek-v4.1-flash-1214-uncensored
           - openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking
+          - openuncensored/inkling-2-mini-uncensored
+          - openuncensored/inkling-2-small-uncensored
+          - openuncensored/kimi-k3.1-pro-uncensored
+          - openuncensored/muse-glimmer-1.5-30b-uncensored
           - openuncensored/nemochonk-nano-95b-a7b-uncensored
           - orca/orcacyber-ergo-1.0
           - orca/orcacyber-flash-1.0
