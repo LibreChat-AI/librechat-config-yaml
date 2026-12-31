@@ -1591,6 +1591,7 @@ endpoints:
           - accounts/fireworks/models/minimax-m4
           - accounts/fireworks/models/minimax-m4-1209
           - accounts/fireworks/models/nemotron-3-ultra-nvfp4
+          - accounts/fireworks/models/nemotron-3p5-super-vl
           - accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b
           - accounts/fireworks/models/qwen3-embedding-8b
           - accounts/fireworks/models/qwen3-reranker-8b
@@ -1750,7 +1751,6 @@ endpoints:
           - deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
           - deepseek-ai/DeepSeek-V3
           - deepseek-ai/DeepSeek-V3-0324
-          - google/gemma-2-2b-it
           - jialinyyzz/humanizer
           - mattshumer/Reflection-Llama-3.1-70B
           - meta-llama/Llama-2-70b-chat-hf
@@ -1962,7 +1962,10 @@ endpoints:
           - ReadyArt/MS3.2-The-Omega-Directive-24B-Unslop-v2.0
           - Sao10K/L3.3-70B-Euryale-v2.3
           - Steelskull/L3.3-Nevoria-R1-70b
-          - TEE/deepseek-v4.1-flash
+          - TEE/deepseek-v4.1-flash-1214
+          - TEE/deepseek-v4.1-flash-1214-uncensored
+          - TEE/deepseek-v4.1-flash-1214:thinking
+          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
@@ -1970,13 +1973,20 @@ endpoints:
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
+          - TEE/glm-5.4
           - TEE/gpt-oss-120b
           - TEE/inkling-2-small
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
+          - TEE/muse-glimmer-1.5
+          - TEE/qwen3-30b-a3b-instruct-2507
+          - TEE/qwen3-coder-next
+          - TEE/qwen3-vl-30b-a3b-instruct
+          - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
+          - TEE/qwen3.8-27b-uncensored-fp8
           - TEE/qwen4-35b-a3b-uncensored
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -2042,6 +2052,7 @@ endpoints:
           - auto-model-standard
           - baidu/ernie-5.5-flash-preview
           - baidu/ernie-light-dt-1.0-intl
+          - bsc-lt/alia-40b-instruct
           - bytedance-seed/seed-2-1-turbo
           - bytedance-seed/seed-2.0-code
           - bytedance-seed/seed-2.0-lite
@@ -2149,6 +2160,7 @@ endpoints:
           - google/gemma-4-26b-a4b-it:thinking
           - google/gemma-4-31b-it
           - google/gemma-4-31b-it:thinking
+          - hauhaucs/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive
           - heabsy/cyberheabsy
           - heabsy/deepseek-v4.1-flash-1214-uncensored
           - heabsy/qwen3.8-27b-uncensored-fast
@@ -2252,12 +2264,15 @@ endpoints:
           - moonshotai/kimi-k3.1-pro-highspeed
           - moonshotai/kimi-k3.2-flash
           - moonshotai/kimi-latest
+          - mrfakename/deepseek-v4.1-flash-1214-abliterated
+          - mrfakename/deepseek-v4.1-flash-1214-abliterated:thinking
           - nano-gpt-help
           - nanogpt/coding-router
           - nanogpt/coding-router:high
           - nanogpt/coding-router:low
           - nanogpt/coding-router:max
           - nanogpt/coding-router:medium
+          - nipux/blitz-1
           - nodecode/cyber-v1
           - nothingiisreal/L3.1-70B-Celeste-V0.1-BF16
           - nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
@@ -2322,8 +2337,14 @@ endpoints:
           - openai/gpt-sol-latest
           - openai/gpt-terra-latest
           - openai/o1
+          - openuncensored/deepseek-rsi
+          - openuncensored/deepseek-rsi:thinking
           - openuncensored/deepseek-v4.1-flash-1214-uncensored
           - openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking
+          - openuncensored/inkling-2-mini-uncensored
+          - openuncensored/inkling-2-small-uncensored
+          - openuncensored/kimi-k3.1-pro-uncensored
+          - openuncensored/muse-glimmer-1.5-30b-uncensored
           - openuncensored/nemochonk-nano-95b-a7b-uncensored
           - orca/orcacyber-ergo-1.0
           - orca/orcacyber-flash-1.0
