@@ -1894,6 +1894,7 @@ endpoints:
           - TEE/glm-5.3-uncensored
           - TEE/glm-5.4
           - TEE/gpt-oss-120b
+          - TEE/hy4.1-flash
           - TEE/inkling-2-small
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
@@ -1975,6 +1976,7 @@ endpoints:
           - bytedance-seed/seed-2-1-turbo
           - bytedance-seed/seed-2.0-code
           - bytedance-seed/seed-2.0-lite
+          - bytedance/doubao-seed-2.1-pro
           - bytedance/doubao-seed-character
           - claw-high
           - claw-low
@@ -1984,7 +1986,6 @@ endpoints:
           - creekside/qwen4-35b-a3b-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored:thinking
-          - dealignai/qwen4-35b-a3b-abliterated
           - deepseek-ai/DeepSeek-R1-0528
           - deepseek-ai/DeepSeek-V3.1
           - deepseek-ai/DeepSeek-V3.1:thinking
@@ -2096,9 +2097,6 @@ endpoints:
           - huihui-ai/Llama-3.3-70B-Instruct-abliterated
           - hyperresearch/ousia-1
           - ibm-granite/granite-4.2-8b
-          - inclusionai/ling-3.0-flash
-          - inclusionai/ling-3.0-flash-vl
-          - inclusionai/ling-3.0-flash:thinking
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
           - inclusionai/ling-3.2-flash
@@ -2171,7 +2169,6 @@ endpoints:
           - mistralai/mistral-small-4-119b-2603
           - mistralai/mistral-small-4-119b-2603:thinking
           - mlabonne/NeuralDaredevil-8B-abliterated
-          - moonshotai/Kimi-K2-Instruct-0905
           - moonshotai/kimi-k2.5
           - moonshotai/kimi-k2.5:thinking
           - moonshotai/kimi-k2.6
@@ -2360,6 +2357,7 @@ endpoints:
           - qwen/qwen3.8-omni-flash
           - qwen/qwen4-35b-a3b
           - qwen/qwen4-35b-a3b-abliterated
+          - qwen/qwen4-35b-a3b-fp8-abliterated
           - qwen/qwen4-35b-a3b-uncensored
           - qwen/qwen4-max
           - qwen/qwen4-max:thinking
@@ -2383,7 +2381,6 @@ endpoints:
           - stepfun/step-5-preview
           - synth-2.5-flash
           - synth-2.5-pro
-          - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
           - tencent/hy4.1-flash
@@ -2754,8 +2751,6 @@ endpoints:
           - minimax/minimax-m3:batch
           - minimax/minimax-m4
           - '---MISTRALAI---'
-          - mistralai/codestral-2508
-          - mistralai/codestral-2508:batch
           - mistralai/ministral-14b-2512
           - mistralai/ministral-3b-2512
           - mistralai/ministral-8b-2512
@@ -3023,6 +3018,7 @@ endpoints:
           - z-ai/glm-5.3:batch
           - z-ai/glm-5.3:tee
           - z-ai/glm-5.4
+          - z-ai/glm-5.4:tee
           - z-ai/glm-5v-turbo
           - '---~ANTHROPIC---'
           - ~anthropic/claude-fable-latest
@@ -3070,7 +3066,6 @@ endpoints:
           - kt/midm-k-3.0-pro
           - liquid/lfm-2.5-24b-a2b
           - liquid/lfm-3-1.7b
-          - microsoft/phi-4
           - motif-technologies/motif-3
           - nex-agi/nex-ic
           - particle-ai/particle-1
