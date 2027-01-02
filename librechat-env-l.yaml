@@ -1894,7 +1894,6 @@ endpoints:
           - TEE/glm-5.3-uncensored
           - TEE/glm-5.4
           - TEE/gpt-oss-120b
-          - TEE/hy4.1-flash
           - TEE/inkling-2-small
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
@@ -1902,7 +1901,6 @@ endpoints:
           - TEE/muse-glimmer-1.5
           - TEE/qwen3-30b-a3b-instruct-2507
           - TEE/qwen3-coder-next
-          - TEE/qwen3-vl-30b-a3b-instruct
           - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
@@ -1984,6 +1982,7 @@ endpoints:
           - cohere/command-r-plus-08-2024
           - coralbricks/deepseek-v4.1-flash-abliterated
           - creekside/qwen4-35b-a3b-uncensored
+          - daily-co/phonellm-mini-alpha-2
           - dealignai/deepseek-v4.1-flash-1214-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored:thinking
           - deepseek-ai/DeepSeek-R1-0528
@@ -2096,6 +2095,7 @@ endpoints:
           - huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated
           - huihui-ai/Llama-3.3-70B-Instruct-abliterated
           - hyperresearch/ousia-1
+          - ibm-granite/granite-4.0-h-micro
           - ibm-granite/granite-4.2-8b
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
@@ -2116,7 +2116,6 @@ endpoints:
           - lyber/deepseek-v4.1-flash-1214-abliterated
           - lyber/deepseek-v4.1-flash-1214-abliterated:thinking
           - lyber/ergo-abliterated
-          - lyber/hy4.1-flash-abliterated
           - lyber/kimi-k3.1-pro-abliterated
           - meganova-ai/manta-flash-1.0
           - meganova-ai/manta-mini-1.0
@@ -2174,7 +2173,6 @@ endpoints:
           - moonshotai/kimi-k2.6
           - moonshotai/kimi-k2.6:thinking
           - moonshotai/kimi-k2.7-code
-          - moonshotai/kimi-k2.7-code-highspeed
           - moonshotai/kimi-k3
           - moonshotai/kimi-k3.1-pro
           - moonshotai/kimi-k3.1-pro-highspeed
@@ -2192,7 +2190,6 @@ endpoints:
           - nodecode/cyber-v1
           - nothingiisreal/L3.1-70B-Celeste-V0.1-BF16
           - nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
-          - nvidia/nemotron-3-nano-30b-a3b
           - nvidia/nemotron-3-super-120b-a12b
           - nvidia/nemotron-3-super-120b-a12b:thinking
           - nvidia/nemotron-3-ultra-550b-a55b
@@ -2259,7 +2256,6 @@ endpoints:
           - openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking
           - openuncensored/inkling-2-mini-uncensored
           - openuncensored/inkling-2-small-uncensored
-          - openuncensored/kimi-k3.1-pro-uncensored
           - openuncensored/muse-glimmer-1.5-30b-uncensored
           - openuncensored/nemochonk-nano-95b-a7b-uncensored
           - orca/orcacyber-ergo-1.0
@@ -2368,6 +2364,7 @@ endpoints:
           - reka/reka-flash-3
           - relace/relace-apply-3
           - relace/relace-search
+          - river/river-1-base
           - routerhub/gemma-4-26b-uncensored
           - routerhub/glm-5.3-flash-uncensored-roleplay
           - routerhub/qwen4-abliterated
@@ -2381,6 +2378,7 @@ endpoints:
           - stepfun/step-5-preview
           - synth-2.5-flash
           - synth-2.5-pro
+          - synth-2.6-flash-r
           - tencent/hy4
           - tencent/hy4-flash
           - tencent/hy4.1-flash
@@ -3081,6 +3079,7 @@ endpoints:
           - relace/relace-apply-3
           - relace/relace-search
           - ricursiveai/ripple-65b-preview
+          - river/river-1-base
           - sao10k/l3-lunaris-8b
           - stepfun/step-3.7-flash
           - stepfun/step-5
