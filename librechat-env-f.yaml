@@ -1626,6 +1626,24 @@ endpoints:
       titleConvo: true
       titleModel: "gpt-4o-mini"
 
+    # GreenPT
+    # https://docs.greenpt.ai
+    # Model list: https://api.greenpt.ai/v1/models
+    - name: "GreenPT"
+      iconURL: "https://docs.greenpt.ai/logo/mark.svg"
+      apiKey: "${GREENPT_API_KEY}"
+      baseURL: "https://api.greenpt.ai/v1"
+      models:
+        default:
+          - deepseek-v4.1-flash-1214
+          - glm-5.4
+        fetch: false
+      titleConvo: true
+      titleModel: "deepseek-v4.1-flash-1214"
+      summarize: false
+      summaryModel: "deepseek-v4.1-flash-1214"
+      modelDisplayLabel: "GreenPT"
+
     # groq
     # Model list: https://console.groq.com/settings/limits
     - name: "groq"
